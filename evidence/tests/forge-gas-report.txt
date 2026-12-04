@@ -1,0 +1,77 @@
+No files changed, compilation skipped
+
+Ran 24 tests for test/AndxVault.t.sol:AndxVaultTest
+[PASS] testFuzz_depositWithdraw_exactAccounting(uint96,uint96) (runs: 256, μ: 210448, ~: 210512)
+[PASS] test_callbackRecipient_cannotReenter() (gas: 944031)
+[PASS] test_callbackRecipient_reenterWithNextNonce_blocked() (gas: 959030)
+[PASS] test_chainIdChangeAfterSigning_rejects() (gas: 132102)
+[PASS] test_changedRecipient_amount_deadline_rejected() (gas: 430839)
+[PASS] test_concurrentNonceReuse_onlyOneSucceeds() (gas: 220145)
+[PASS] test_deadlineEqualToBlockTime_ok_oneSecondLate_rejected() (gas: 229105)
+[PASS] test_deposit_creditsExactlyAndEmits() (gas: 101258)
+[PASS] test_deposit_zeroReverts() (gas: 37120)
+[PASS] test_digest_matchesIndependentEip712() (gas: 18367)
+[PASS] test_futureNonce_rejected() (gas: 124614)
+[PASS] test_highS_malleatedSignature_rejected() (gas: 248051)
+[PASS] test_malformedSignatures_rejected() (gas: 293057)
+[PASS] test_plainTransferReverts_forcedEthKeepsBackingAboveLiability() (gas: 215661)
+[PASS] test_precisionAbove2pow53() (gas: 209369)
+[PASS] test_replay_rejected() (gas: 228505)
+[PASS] test_revertingRecipient_revertsWholeCall_stateUnchanged() (gas: 299656)
+[PASS] test_signatureForOtherDeployment_notAccepted() (gas: 966169)
+[PASS] test_twoOwnersIsolated() (gas: 297709)
+[PASS] test_withdraw_happyPath_bySomeoneElse() (gas: 216877)
+[PASS] test_wrongDomainName_wrongVersion_wrongChain_wrongContract_revert() (gas: 260216)
+[PASS] test_wrongSigner_reverts() (gas: 131410)
+[PASS] test_zeroAmount_and_overdraft_rejected() (gas: 253100)
+[PASS] test_zeroOwnerOrRecipient_rejected() (gas: 151932)
+Suite result: ok. 24 passed; 0 failed; 0 skipped; finished in 89.80ms (106.03ms CPU time)
+
+╭--------------------------------------+-----------------+-------+--------+--------+---------╮
+| src/AndxVault.sol:AndxVault Contract |                 |       |        |        |         |
++============================================================================================+
+| Deployment Cost                      | Deployment Size |       |        |        |         |
+|--------------------------------------+-----------------+-------+--------+--------+---------|
+| 794367                               | 3833            |       |        |        |         |
+|--------------------------------------+-----------------+-------+--------+--------+---------|
+|                                      |                 |       |        |        |         |
+|--------------------------------------+-----------------+-------+--------+--------+---------|
+| Function Name                        | Min             | Avg   | Median | Max    | # Calls |
+|--------------------------------------+-----------------+-------+--------+--------+---------|
+| balances                             | 2515            | 2515  | 2515   | 2515   | 268     |
+|--------------------------------------+-----------------+-------+--------+--------+---------|
+| deposit                              | 26446           | 69383 | 69660  | 69660  | 280     |
+|--------------------------------------+-----------------+-------+--------+--------+---------|
+| digest                               | 1213            | 1213  | 1213   | 1213   | 4       |
+|--------------------------------------+-----------------+-------+--------+--------+---------|
+| domainSeparator                      | 393             | 393   | 393    | 393    | 1       |
+|--------------------------------------+-----------------+-------+--------+--------+---------|
+| nonces                               | 2492            | 2492  | 2492   | 2492   | 10      |
+|--------------------------------------+-----------------+-------+--------+--------+---------|
+| receive                              | 21106           | 21106 | 21106  | 21106  | 1       |
+|--------------------------------------+-----------------+-------+--------+--------+---------|
+| totalLiability                       | 2306            | 2306  | 2306   | 2306   | 520     |
+|--------------------------------------+-----------------+-------+--------+--------+---------|
+| withdraw                             | 28555           | 96352 | 102285 | 125720 | 294     |
+╰--------------------------------------+-----------------+-------+--------+--------+---------╯
+
+╭--------------------------------------------------+-----------------+--------+--------+--------+---------╮
+| test/AndxVault.t.sol:ReentrantRecipient Contract |                 |        |        |        |         |
++=========================================================================================================+
+| Deployment Cost                                  | Deployment Size |        |        |        |         |
+|--------------------------------------------------+-----------------+--------+--------+--------+---------|
+| 444532                                           | 1966            |        |        |        |         |
+|--------------------------------------------------+-----------------+--------+--------+--------+---------|
+|                                                  |                 |        |        |        |         |
+|--------------------------------------------------+-----------------+--------+--------+--------+---------|
+| Function Name                                    | Min             | Avg    | Median | Max    | # Calls |
+|--------------------------------------------------+-----------------+--------+--------+--------+---------|
+| arm                                              | 226424          | 236368 | 236368 | 246312 | 2       |
+|--------------------------------------------------+-----------------+--------+--------+--------+---------|
+| received                                         | 2316            | 2316   | 2316   | 2316   | 1       |
+|--------------------------------------------------+-----------------+--------+--------+--------+---------|
+| reentryBlocked                                   | 2365            | 2365   | 2365   | 2365   | 2       |
+╰--------------------------------------------------+-----------------+--------+--------+--------+---------╯
+
+
+Ran 1 test suite in 125.06ms (89.80ms CPU time): 24 tests passed, 0 failed, 0 skipped (24 total tests)

@@ -1,0 +1,13 @@
+{
+  "seed": 20261204,
+  "ops": 10000,
+  "counts": {
+    "upsert": 4500,
+    "cancel": 1953,
+    "peek": 971,
+    "popDue": 1519,
+    "size": 738,
+    "invalid": 319
+  },
+  "finalSize": 78
+}

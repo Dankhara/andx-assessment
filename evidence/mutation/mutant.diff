@@ -1,0 +1,11 @@
+--- /work/src/AndxVault.sol	2026-12-04 17:51:22.771045855 +0000
++++ src/AndxVault.sol	2026-12-04 19:47:13.628745006 +0000
+@@ -58,7 +58,7 @@
+             balances[auth.owner] = bal - auth.amount; // checked above
+         }
+         totalLiability -= auth.amount;
+-        nonces[auth.owner] = expectedNonce + 1;
++        // MUTANT: nonce increment removed
+         emit Withdrawn(auth.owner, auth.recipient, auth.amount, auth.nonce);
+ 
+         (bool ok,) = auth.recipient.call{value: auth.amount}("");

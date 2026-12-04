@@ -1,0 +1,60 @@
+{
+  "file": "evidence/load/baseline-20261204T194724Z.json.gz",
+  "first": "2026-12-04T19:47:31.894869001Z",
+  "last": "2026-12-04T19:48:50.874992843Z",
+  "dropped_iterations": 0,
+  "breakdown": [
+    {
+      "phase": "ramp",
+      "endpoint": "account",
+      "requests": 46,
+      "status": {
+        "200": 46
+      },
+      "p50_ms": 2.8,
+      "p95_ms": 4.59,
+      "p99_ms": 6.77,
+      "max_ms": 6.77,
+      "semantic_ok": "46/46"
+    },
+    {
+      "phase": "ramp",
+      "endpoint": "history",
+      "requests": 212,
+      "status": {
+        "200": 212
+      },
+      "p50_ms": 4.16,
+      "p95_ms": 10.12,
+      "p99_ms": 56.95,
+      "max_ms": 62.91,
+      "semantic_ok": "212/212"
+    },
+    {
+      "phase": "steady-100",
+      "endpoint": "account",
+      "requests": 205,
+      "status": {
+        "200": 205
+      },
+      "p50_ms": 2.88,
+      "p95_ms": 6.4,
+      "p99_ms": 11.53,
+      "max_ms": 30.99,
+      "semantic_ok": "205/205"
+    },
+    {
+      "phase": "steady-100",
+      "endpoint": "history",
+      "requests": 990,
+      "status": {
+        "200": 990
+      },
+      "p50_ms": 2.95,
+      "p95_ms": 5.5,
+      "p99_ms": 8.31,
+      "max_ms": 39.98,
+      "semantic_ok": "990/990"
+    }
+  ]
+}

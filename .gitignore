@@ -1,0 +1,42 @@
+# --- dependencies and build output ---
+node_modules/
+dist/
+web/dist/
+*.tsbuildinfo
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+contracts/invariant-metrics/
+coverage/
+
+# --- generated at runtime (recreated by `make seed`) ---
+/deployments.json
+
+# --- local env, editors, OS, logs ---
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+*.swp
+.DS_Store
+*.log
+npm-debug.log*
+# evidence logs are deliverables
+!evidence/**/*.log
+
+# --- assessment package as received (reviewers already have it) ---
+# Kept in the repo: fixtures/ and load/ (used by the tests, seeds and load runs).
+/Assessment.pdf
+/START-HERE.txt
+/SPECIFICATION.txt
+/DATA-STRUCTURES.txt
+/LOAD-TESTING.txt
+/SUBMISSION.txt
+/REFERENCES.txt
+/MANIFEST.json
+/templates/
+/interfaces/
+
+# --- private correspondence ---
+/whatsapp.txt

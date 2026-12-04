@@ -1,0 +1,10 @@
+**/node_modules
+**/dist
+contracts/out
+contracts/cache
+evidence
+.git
+deployments.json
+Assessment.pdf
+whatsapp.txt
+web/dist

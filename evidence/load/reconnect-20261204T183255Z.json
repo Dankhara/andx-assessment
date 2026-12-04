@@ -1,0 +1,648 @@
+{
+  "kind": "MODEL (simulated clients, no real sockets)",
+  "params": {
+    "clients": 1000,
+    "outageEndsMs": 10000,
+    "serverCapacityPer100ms": 50,
+    "tickMs": 10,
+    "horizonMs": 40000
+  },
+  "results": [
+    {
+      "policy": "immediate",
+      "clients": 1000,
+      "totalRequests": 105725,
+      "requestsDuringOutage": 95225,
+      "peakRequestsPerSecond": 10000,
+      "reconnected": 1000,
+      "p50ReconnectMs": 11050,
+      "p99ReconnectMs": 11990,
+      "perSecond": [
+        {
+          "s": 0,
+          "requests": 5225,
+          "accepted": 0
+        },
+        {
+          "s": 1,
+          "requests": 10000,
+          "accepted": 0
+        },
+        {
+          "s": 2,
+          "requests": 10000,
+          "accepted": 0
+        },
+        {
+          "s": 3,
+          "requests": 10000,
+          "accepted": 0
+        },
+        {
+          "s": 4,
+          "requests": 10000,
+          "accepted": 0
+        },
+        {
+          "s": 5,
+          "requests": 10000,
+          "accepted": 0
+        },
+        {
+          "s": 6,
+          "requests": 10000,
+          "accepted": 0
+        },
+        {
+          "s": 7,
+          "requests": 10000,
+          "accepted": 0
+        },
+        {
+          "s": 8,
+          "requests": 10000,
+          "accepted": 0
+        },
+        {
+          "s": 9,
+          "requests": 10000,
+          "accepted": 0
+        },
+        {
+          "s": 10,
+          "requests": 7750,
+          "accepted": 500
+        },
+        {
+          "s": 11,
+          "requests": 2750,
+          "accepted": 500
+        },
+        {
+          "s": 12,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 13,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 14,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 15,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 16,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 17,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 18,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 19,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 20,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 21,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 22,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 23,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 24,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 25,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 26,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 27,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 28,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 29,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 30,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 31,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 32,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 33,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 34,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 35,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 36,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 37,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 38,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 39,
+          "requests": 0,
+          "accepted": 0
+        }
+      ]
+    },
+    {
+      "policy": "backoff-jitter",
+      "clients": 1000,
+      "totalRequests": 7121,
+      "requestsDuringOutage": 6121,
+      "peakRequestsPerSecond": 2030,
+      "reconnected": 1000,
+      "p50ReconnectMs": 12410,
+      "p99ReconnectMs": 17240,
+      "perSecond": [
+        {
+          "s": 0,
+          "requests": 2030,
+          "accepted": 0
+        },
+        {
+          "s": 1,
+          "requests": 1376,
+          "accepted": 0
+        },
+        {
+          "s": 2,
+          "requests": 651,
+          "accepted": 0
+        },
+        {
+          "s": 3,
+          "requests": 459,
+          "accepted": 0
+        },
+        {
+          "s": 4,
+          "requests": 319,
+          "accepted": 0
+        },
+        {
+          "s": 5,
+          "requests": 335,
+          "accepted": 0
+        },
+        {
+          "s": 6,
+          "requests": 258,
+          "accepted": 0
+        },
+        {
+          "s": 7,
+          "requests": 218,
+          "accepted": 0
+        },
+        {
+          "s": 8,
+          "requests": 223,
+          "accepted": 0
+        },
+        {
+          "s": 9,
+          "requests": 252,
+          "accepted": 0
+        },
+        {
+          "s": 10,
+          "requests": 223,
+          "accepted": 223
+        },
+        {
+          "s": 11,
+          "requests": 219,
+          "accepted": 219
+        },
+        {
+          "s": 12,
+          "requests": 152,
+          "accepted": 152
+        },
+        {
+          "s": 13,
+          "requests": 143,
+          "accepted": 143
+        },
+        {
+          "s": 14,
+          "requests": 102,
+          "accepted": 102
+        },
+        {
+          "s": 15,
+          "requests": 92,
+          "accepted": 92
+        },
+        {
+          "s": 16,
+          "requests": 52,
+          "accepted": 52
+        },
+        {
+          "s": 17,
+          "requests": 17,
+          "accepted": 17
+        },
+        {
+          "s": 18,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 19,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 20,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 21,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 22,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 23,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 24,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 25,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 26,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 27,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 28,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 29,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 30,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 31,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 32,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 33,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 34,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 35,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 36,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 37,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 38,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 39,
+          "requests": 0,
+          "accepted": 0
+        }
+      ]
+    },
+    {
+      "policy": "immediate-duplicated-loops",
+      "clients": 1000,
+      "totalRequests": 315175,
+      "requestsDuringOutage": 285675,
+      "peakRequestsPerSecond": 30000,
+      "reconnected": 1000,
+      "p50ReconnectMs": 11050,
+      "p99ReconnectMs": 11990,
+      "perSecond": [
+        {
+          "s": 0,
+          "requests": 15675,
+          "accepted": 0
+        },
+        {
+          "s": 1,
+          "requests": 30000,
+          "accepted": 0
+        },
+        {
+          "s": 2,
+          "requests": 30000,
+          "accepted": 0
+        },
+        {
+          "s": 3,
+          "requests": 30000,
+          "accepted": 0
+        },
+        {
+          "s": 4,
+          "requests": 30000,
+          "accepted": 0
+        },
+        {
+          "s": 5,
+          "requests": 30000,
+          "accepted": 0
+        },
+        {
+          "s": 6,
+          "requests": 30000,
+          "accepted": 0
+        },
+        {
+          "s": 7,
+          "requests": 30000,
+          "accepted": 0
+        },
+        {
+          "s": 8,
+          "requests": 30000,
+          "accepted": 0
+        },
+        {
+          "s": 9,
+          "requests": 30000,
+          "accepted": 0
+        },
+        {
+          "s": 10,
+          "requests": 22250,
+          "accepted": 500
+        },
+        {
+          "s": 11,
+          "requests": 7250,
+          "accepted": 500
+        },
+        {
+          "s": 12,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 13,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 14,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 15,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 16,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 17,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 18,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 19,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 20,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 21,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 22,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 23,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 24,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 25,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 26,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 27,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 28,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 29,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 30,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 31,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 32,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 33,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 34,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 35,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 36,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 37,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 38,
+          "requests": 0,
+          "accepted": 0
+        },
+        {
+          "s": 39,
+          "requests": 0,
+          "accepted": 0
+        }
+      ]
+    }
+  ]
+}

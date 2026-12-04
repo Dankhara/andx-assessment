@@ -1,0 +1,1632 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: /scripts/read-workload.js
+        output: json (/evidence/load/full-20261204T193806Z.json.gz)
+
+     scenarios: (100.00%) 1 scenario, 10000 max VUs, 8m10s max duration (incl. graceful stop):
+              * reads: Up to 10000 looping VUs for 8m0s over 7 stages (gracefulRampDown: 10s, gracefulStop: 10s)
+
+
+Init    [  79% ] 07932/10000 VUs initialized
+reads   [   0% ]
+
+running (0m00.7s), 00002/10000 VUs, 0 complete and 0 interrupted iterations
+reads   [   0% ] 00002/10000 VUs  0m00.7s/8m00.0s
+
+running (0m01.7s), 00005/10000 VUs, 0 complete and 0 interrupted iterations
+reads   [   0% ] 00005/10000 VUs  0m01.7s/8m00.0s
+
+running (0m02.7s), 00009/10000 VUs, 0 complete and 0 interrupted iterations
+reads   [   1% ] 00009/10000 VUs  0m02.7s/8m00.0s
+
+running (0m03.7s), 00012/10000 VUs, 0 complete and 0 interrupted iterations
+reads   [   1% ] 00012/10000 VUs  0m03.7s/8m00.0s
+
+running (0m04.7s), 00015/10000 VUs, 0 complete and 0 interrupted iterations
+reads   [   1% ] 00015/10000 VUs  0m04.7s/8m00.0s
+
+running (0m05.7s), 00019/10000 VUs, 1 complete and 0 interrupted iterations
+reads   [   1% ] 00019/10000 VUs  0m05.7s/8m00.0s
+
+running (0m06.7s), 00022/10000 VUs, 4 complete and 0 interrupted iterations
+reads   [   1% ] 00022/10000 VUs  0m06.7s/8m00.0s
+
+running (0m07.7s), 00025/10000 VUs, 7 complete and 0 interrupted iterations
+reads   [   2% ] 00025/10000 VUs  0m07.7s/8m00.0s
+
+running (0m08.7s), 00029/10000 VUs, 13 complete and 0 interrupted iterations
+reads   [   2% ] 00029/10000 VUs  0m08.7s/8m00.0s
+
+running (0m09.7s), 00032/10000 VUs, 15 complete and 0 interrupted iterations
+reads   [   2% ] 00032/10000 VUs  0m09.7s/8m00.0s
+
+running (0m10.7s), 00035/10000 VUs, 21 complete and 0 interrupted iterations
+reads   [   2% ] 00035/10000 VUs  0m10.7s/8m00.0s
+
+running (0m11.7s), 00039/10000 VUs, 27 complete and 0 interrupted iterations
+reads   [   2% ] 00039/10000 VUs  0m11.7s/8m00.0s
+
+running (0m12.7s), 00042/10000 VUs, 35 complete and 0 interrupted iterations
+reads   [   3% ] 00042/10000 VUs  0m12.7s/8m00.0s
+
+running (0m13.7s), 00045/10000 VUs, 39 complete and 0 interrupted iterations
+reads   [   3% ] 00045/10000 VUs  0m13.7s/8m00.0s
+
+running (0m14.7s), 00049/10000 VUs, 45 complete and 0 interrupted iterations
+reads   [   3% ] 00049/10000 VUs  0m14.7s/8m00.0s
+
+running (0m15.7s), 00052/10000 VUs, 54 complete and 0 interrupted iterations
+reads   [   3% ] 00052/10000 VUs  0m15.7s/8m00.0s
+
+running (0m16.7s), 00055/10000 VUs, 66 complete and 0 interrupted iterations
+reads   [   3% ] 00055/10000 VUs  0m16.7s/8m00.0s
+
+running (0m17.7s), 00059/10000 VUs, 76 complete and 0 interrupted iterations
+reads   [   4% ] 00059/10000 VUs  0m17.7s/8m00.0s
+
+running (0m18.7s), 00062/10000 VUs, 84 complete and 0 interrupted iterations
+reads   [   4% ] 00062/10000 VUs  0m18.7s/8m00.0s
+
+running (0m19.7s), 00065/10000 VUs, 94 complete and 0 interrupted iterations
+reads   [   4% ] 00065/10000 VUs  0m19.7s/8m00.0s
+
+running (0m20.7s), 00069/10000 VUs, 106 complete and 0 interrupted iterations
+reads   [   4% ] 00069/10000 VUs  0m20.7s/8m00.0s
+
+running (0m21.7s), 00072/10000 VUs, 126 complete and 0 interrupted iterations
+reads   [   5% ] 00072/10000 VUs  0m21.7s/8m00.0s
+
+running (0m22.7s), 00075/10000 VUs, 133 complete and 0 interrupted iterations
+reads   [   5% ] 00075/10000 VUs  0m22.7s/8m00.0s
+
+running (0m23.7s), 00079/10000 VUs, 147 complete and 0 interrupted iterations
+reads   [   5% ] 00079/10000 VUs  0m23.7s/8m00.0s
+
+running (0m24.7s), 00082/10000 VUs, 161 complete and 0 interrupted iterations
+reads   [   5% ] 00082/10000 VUs  0m24.7s/8m00.0s
+
+running (0m25.7s), 00085/10000 VUs, 178 complete and 0 interrupted iterations
+reads   [   5% ] 00085/10000 VUs  0m25.7s/8m00.0s
+
+running (0m26.7s), 00089/10000 VUs, 191 complete and 0 interrupted iterations
+reads   [   6% ] 00089/10000 VUs  0m26.7s/8m00.0s
+
+running (0m27.7s), 00092/10000 VUs, 207 complete and 0 interrupted iterations
+reads   [   6% ] 00092/10000 VUs  0m27.7s/8m00.0s
+
+running (0m28.7s), 00095/10000 VUs, 225 complete and 0 interrupted iterations
+reads   [   6% ] 00095/10000 VUs  0m28.7s/8m00.0s
+
+running (0m29.7s), 00099/10000 VUs, 240 complete and 0 interrupted iterations
+reads   [   6% ] 00099/10000 VUs  0m29.7s/8m00.0s
+
+running (0m30.7s), 00100/10000 VUs, 259 complete and 0 interrupted iterations
+reads   [   6% ] 00100/10000 VUs  0m30.7s/8m00.0s
+
+running (0m31.7s), 00100/10000 VUs, 282 complete and 0 interrupted iterations
+reads   [   7% ] 00100/10000 VUs  0m31.7s/8m00.0s
+
+running (0m32.7s), 00100/10000 VUs, 298 complete and 0 interrupted iterations
+reads   [   7% ] 00100/10000 VUs  0m32.7s/8m00.0s
+
+running (0m33.7s), 00100/10000 VUs, 323 complete and 0 interrupted iterations
+reads   [   7% ] 00100/10000 VUs  0m33.7s/8m00.0s
+
+running (0m34.7s), 00100/10000 VUs, 342 complete and 0 interrupted iterations
+reads   [   7% ] 00100/10000 VUs  0m34.7s/8m00.0s
+
+running (0m35.7s), 00100/10000 VUs, 366 complete and 0 interrupted iterations
+reads   [   7% ] 00100/10000 VUs  0m35.7s/8m00.0s
+
+running (0m36.7s), 00100/10000 VUs, 378 complete and 0 interrupted iterations
+reads   [   8% ] 00100/10000 VUs  0m36.7s/8m00.0s
+
+running (0m37.7s), 00100/10000 VUs, 398 complete and 0 interrupted iterations
+reads   [   8% ] 00100/10000 VUs  0m37.7s/8m00.0s
+
+running (0m38.7s), 00100/10000 VUs, 424 complete and 0 interrupted iterations
+reads   [   8% ] 00100/10000 VUs  0m38.7s/8m00.0s
+
+running (0m39.7s), 00100/10000 VUs, 438 complete and 0 interrupted iterations
+reads   [   8% ] 00100/10000 VUs  0m39.7s/8m00.0s
+
+running (0m40.7s), 00100/10000 VUs, 459 complete and 0 interrupted iterations
+reads   [   8% ] 00100/10000 VUs  0m40.7s/8m00.0s
+
+running (0m41.7s), 00100/10000 VUs, 485 complete and 0 interrupted iterations
+reads   [   9% ] 00100/10000 VUs  0m41.7s/8m00.0s
+
+running (0m42.7s), 00100/10000 VUs, 501 complete and 0 interrupted iterations
+reads   [   9% ] 00100/10000 VUs  0m42.7s/8m00.0s
+
+running (0m43.7s), 00100/10000 VUs, 522 complete and 0 interrupted iterations
+reads   [   9% ] 00100/10000 VUs  0m43.7s/8m00.0s
+
+running (0m44.7s), 00100/10000 VUs, 541 complete and 0 interrupted iterations
+reads   [   9% ] 00100/10000 VUs  0m44.7s/8m00.0s
+
+running (0m45.7s), 00100/10000 VUs, 558 complete and 0 interrupted iterations
+reads   [  10% ] 00100/10000 VUs  0m45.7s/8m00.0s
+
+running (0m46.7s), 00100/10000 VUs, 583 complete and 0 interrupted iterations
+reads   [  10% ] 00100/10000 VUs  0m46.7s/8m00.0s
+
+running (0m47.7s), 00100/10000 VUs, 603 complete and 0 interrupted iterations
+reads   [  10% ] 00100/10000 VUs  0m47.7s/8m00.0s
+
+running (0m48.7s), 00100/10000 VUs, 621 complete and 0 interrupted iterations
+reads   [  10% ] 00100/10000 VUs  0m48.7s/8m00.0s
+
+running (0m49.7s), 00100/10000 VUs, 637 complete and 0 interrupted iterations
+reads   [  10% ] 00100/10000 VUs  0m49.7s/8m00.0s
+
+running (0m50.7s), 00100/10000 VUs, 659 complete and 0 interrupted iterations
+reads   [  11% ] 00100/10000 VUs  0m50.7s/8m00.0s
+
+running (0m51.7s), 00100/10000 VUs, 686 complete and 0 interrupted iterations
+reads   [  11% ] 00100/10000 VUs  0m51.7s/8m00.0s
+
+running (0m52.7s), 00100/10000 VUs, 702 complete and 0 interrupted iterations
+reads   [  11% ] 00100/10000 VUs  0m52.7s/8m00.0s
+
+running (0m53.7s), 00100/10000 VUs, 720 complete and 0 interrupted iterations
+reads   [  11% ] 00100/10000 VUs  0m53.7s/8m00.0s
+
+running (0m54.7s), 00100/10000 VUs, 738 complete and 0 interrupted iterations
+reads   [  11% ] 00100/10000 VUs  0m54.7s/8m00.0s
+
+running (0m55.7s), 00100/10000 VUs, 763 complete and 0 interrupted iterations
+reads   [  12% ] 00100/10000 VUs  0m55.7s/8m00.0s
+
+running (0m56.7s), 00100/10000 VUs, 779 complete and 0 interrupted iterations
+reads   [  12% ] 00100/10000 VUs  0m56.7s/8m00.0s
+
+running (0m57.7s), 00100/10000 VUs, 803 complete and 0 interrupted iterations
+reads   [  12% ] 00100/10000 VUs  0m57.7s/8m00.0s
+
+running (0m58.7s), 00100/10000 VUs, 821 complete and 0 interrupted iterations
+reads   [  12% ] 00100/10000 VUs  0m58.7s/8m00.0s
+
+running (0m59.7s), 00100/10000 VUs, 838 complete and 0 interrupted iterations
+reads   [  12% ] 00100/10000 VUs  0m59.7s/8m00.0s
+
+running (1m00.7s), 00100/10000 VUs, 860 complete and 0 interrupted iterations
+reads   [  13% ] 00100/10000 VUs  1m00.7s/8m00.0s
+
+running (1m01.7s), 00100/10000 VUs, 881 complete and 0 interrupted iterations
+reads   [  13% ] 00100/10000 VUs  1m01.7s/8m00.0s
+
+running (1m02.7s), 00100/10000 VUs, 905 complete and 0 interrupted iterations
+reads   [  13% ] 00100/10000 VUs  1m02.7s/8m00.0s
+
+running (1m03.7s), 00100/10000 VUs, 921 complete and 0 interrupted iterations
+reads   [  13% ] 00100/10000 VUs  1m03.7s/8m00.0s
+
+running (1m04.7s), 00100/10000 VUs, 934 complete and 0 interrupted iterations
+reads   [  13% ] 00100/10000 VUs  1m04.7s/8m00.0s
+
+running (1m05.7s), 00100/10000 VUs, 958 complete and 0 interrupted iterations
+reads   [  14% ] 00100/10000 VUs  1m05.7s/8m00.0s
+
+running (1m06.7s), 00100/10000 VUs, 983 complete and 0 interrupted iterations
+reads   [  14% ] 00100/10000 VUs  1m06.7s/8m00.0s
+
+running (1m07.7s), 00100/10000 VUs, 1003 complete and 0 interrupted iterations
+reads   [  14% ] 00100/10000 VUs  1m07.7s/8m00.0s
+
+running (1m08.7s), 00100/10000 VUs, 1024 complete and 0 interrupted iterations
+reads   [  14% ] 00100/10000 VUs  1m08.7s/8m00.0s
+
+running (1m09.7s), 00100/10000 VUs, 1038 complete and 0 interrupted iterations
+reads   [  15% ] 00100/10000 VUs  1m09.7s/8m00.0s
+
+running (1m10.7s), 00100/10000 VUs, 1058 complete and 0 interrupted iterations
+reads   [  15% ] 00100/10000 VUs  1m10.7s/8m00.0s
+
+running (1m11.7s), 00100/10000 VUs, 1082 complete and 0 interrupted iterations
+reads   [  15% ] 00100/10000 VUs  1m11.7s/8m00.0s
+
+running (1m12.7s), 00100/10000 VUs, 1104 complete and 0 interrupted iterations
+reads   [  15% ] 00100/10000 VUs  1m12.7s/8m00.0s
+
+running (1m13.7s), 00100/10000 VUs, 1125 complete and 0 interrupted iterations
+reads   [  15% ] 00100/10000 VUs  1m13.7s/8m00.0s
+
+running (1m14.7s), 00100/10000 VUs, 1141 complete and 0 interrupted iterations
+reads   [  16% ] 00100/10000 VUs  1m14.7s/8m00.0s
+
+running (1m15.7s), 00100/10000 VUs, 1158 complete and 0 interrupted iterations
+reads   [  16% ] 00100/10000 VUs  1m15.7s/8m00.0s
+
+running (1m16.7s), 00100/10000 VUs, 1181 complete and 0 interrupted iterations
+reads   [  16% ] 00100/10000 VUs  1m16.7s/8m00.0s
+
+running (1m17.7s), 00100/10000 VUs, 1202 complete and 0 interrupted iterations
+reads   [  16% ] 00100/10000 VUs  1m17.7s/8m00.0s
+
+running (1m18.7s), 00100/10000 VUs, 1223 complete and 0 interrupted iterations
+reads   [  16% ] 00100/10000 VUs  1m18.7s/8m00.0s
+
+running (1m19.7s), 00100/10000 VUs, 1243 complete and 0 interrupted iterations
+reads   [  17% ] 00100/10000 VUs  1m19.7s/8m00.0s
+
+running (1m20.7s), 00100/10000 VUs, 1259 complete and 0 interrupted iterations
+reads   [  17% ] 00100/10000 VUs  1m20.7s/8m00.0s
+
+running (1m21.7s), 00100/10000 VUs, 1275 complete and 0 interrupted iterations
+reads   [  17% ] 00100/10000 VUs  1m21.7s/8m00.0s
+
+running (1m22.7s), 00100/10000 VUs, 1305 complete and 0 interrupted iterations
+reads   [  17% ] 00100/10000 VUs  1m22.7s/8m00.0s
+
+running (1m23.7s), 00100/10000 VUs, 1325 complete and 0 interrupted iterations
+reads   [  17% ] 00100/10000 VUs  1m23.7s/8m00.0s
+
+running (1m24.7s), 00100/10000 VUs, 1341 complete and 0 interrupted iterations
+reads   [  18% ] 00100/10000 VUs  1m24.7s/8m00.0s
+
+running (1m25.7s), 00100/10000 VUs, 1361 complete and 0 interrupted iterations
+reads   [  18% ] 00100/10000 VUs  1m25.7s/8m00.0s
+
+running (1m26.7s), 00100/10000 VUs, 1383 complete and 0 interrupted iterations
+reads   [  18% ] 00100/10000 VUs  1m26.7s/8m00.0s
+
+running (1m27.7s), 00100/10000 VUs, 1400 complete and 0 interrupted iterations
+reads   [  18% ] 00100/10000 VUs  1m27.7s/8m00.0s
+
+running (1m28.7s), 00100/10000 VUs, 1419 complete and 0 interrupted iterations
+reads   [  18% ] 00100/10000 VUs  1m28.7s/8m00.0s
+
+running (1m29.7s), 00100/10000 VUs, 1440 complete and 0 interrupted iterations
+reads   [  19% ] 00100/10000 VUs  1m29.7s/8m00.0s
+
+running (1m30.7s), 00110/10000 VUs, 1460 complete and 0 interrupted iterations
+reads   [  19% ] 00110/10000 VUs  1m30.7s/8m00.0s
+
+running (1m31.7s), 00125/10000 VUs, 1484 complete and 0 interrupted iterations
+reads   [  19% ] 00125/10000 VUs  1m31.7s/8m00.0s
+
+running (1m32.7s), 00140/10000 VUs, 1503 complete and 0 interrupted iterations
+reads   [  19% ] 00140/10000 VUs  1m32.7s/8m00.0s
+
+running (1m33.7s), 00155/10000 VUs, 1520 complete and 0 interrupted iterations
+reads   [  20% ] 00155/10000 VUs  1m33.7s/8m00.0s
+
+running (1m34.7s), 00170/10000 VUs, 1541 complete and 0 interrupted iterations
+reads   [  20% ] 00170/10000 VUs  1m34.7s/8m00.0s
+
+running (1m35.7s), 00185/10000 VUs, 1565 complete and 0 interrupted iterations
+reads   [  20% ] 00185/10000 VUs  1m35.7s/8m00.0s
+
+running (1m36.7s), 00200/10000 VUs, 1612 complete and 0 interrupted iterations
+reads   [  20% ] 00200/10000 VUs  1m36.7s/8m00.0s
+
+running (1m37.7s), 00215/10000 VUs, 1637 complete and 0 interrupted iterations
+reads   [  20% ] 00215/10000 VUs  1m37.7s/8m00.0s
+
+running (1m38.7s), 00230/10000 VUs, 1679 complete and 0 interrupted iterations
+reads   [  21% ] 00230/10000 VUs  1m38.7s/8m00.0s
+
+running (1m39.7s), 00245/10000 VUs, 1707 complete and 0 interrupted iterations
+reads   [  21% ] 00245/10000 VUs  1m39.7s/8m00.0s
+
+running (1m40.7s), 00260/10000 VUs, 1756 complete and 0 interrupted iterations
+reads   [  21% ] 00260/10000 VUs  1m40.7s/8m00.0s
+
+running (1m41.7s), 00275/10000 VUs, 1804 complete and 0 interrupted iterations
+reads   [  21% ] 00275/10000 VUs  1m41.7s/8m00.0s
+
+running (1m42.7s), 00290/10000 VUs, 1860 complete and 0 interrupted iterations
+reads   [  21% ] 00290/10000 VUs  1m42.7s/8m00.0s
+
+running (1m43.7s), 00305/10000 VUs, 1907 complete and 0 interrupted iterations
+reads   [  22% ] 00305/10000 VUs  1m43.7s/8m00.0s
+
+running (1m44.7s), 00320/10000 VUs, 1963 complete and 0 interrupted iterations
+reads   [  22% ] 00320/10000 VUs  1m44.7s/8m00.0s
+
+running (1m45.7s), 00335/10000 VUs, 2013 complete and 0 interrupted iterations
+reads   [  22% ] 00335/10000 VUs  1m45.7s/8m00.0s
+
+running (1m46.7s), 00350/10000 VUs, 2080 complete and 0 interrupted iterations
+reads   [  22% ] 00350/10000 VUs  1m46.7s/8m00.0s
+
+running (1m47.7s), 00365/10000 VUs, 2149 complete and 0 interrupted iterations
+reads   [  22% ] 00365/10000 VUs  1m47.7s/8m00.0s
+
+running (1m48.7s), 00380/10000 VUs, 2206 complete and 0 interrupted iterations
+reads   [  23% ] 00380/10000 VUs  1m48.7s/8m00.0s
+
+running (1m49.7s), 00395/10000 VUs, 2288 complete and 0 interrupted iterations
+reads   [  23% ] 00395/10000 VUs  1m49.7s/8m00.0s
+
+running (1m50.7s), 00410/10000 VUs, 2345 complete and 0 interrupted iterations
+reads   [  23% ] 00410/10000 VUs  1m50.7s/8m00.0s
+
+running (1m51.7s), 00425/10000 VUs, 2432 complete and 0 interrupted iterations
+reads   [  23% ] 00425/10000 VUs  1m51.7s/8m00.0s
+
+running (1m52.7s), 00440/10000 VUs, 2514 complete and 0 interrupted iterations
+reads   [  23% ] 00440/10000 VUs  1m52.7s/8m00.0s
+
+running (1m53.7s), 00456/10000 VUs, 2597 complete and 0 interrupted iterations
+reads   [  24% ] 00456/10000 VUs  1m53.7s/8m00.0s
+
+running (1m54.7s), 00470/10000 VUs, 2680 complete and 0 interrupted iterations
+reads   [  24% ] 00470/10000 VUs  1m54.7s/8m00.0s
+
+running (1m55.7s), 00485/10000 VUs, 2762 complete and 0 interrupted iterations
+reads   [  24% ] 00485/10000 VUs  1m55.7s/8m00.0s
+
+running (1m56.7s), 00500/10000 VUs, 2858 complete and 0 interrupted iterations
+reads   [  24% ] 00500/10000 VUs  1m56.7s/8m00.0s
+
+running (1m57.7s), 00515/10000 VUs, 2952 complete and 0 interrupted iterations
+reads   [  25% ] 00515/10000 VUs  1m57.7s/8m00.0s
+
+running (1m58.7s), 00530/10000 VUs, 3043 complete and 0 interrupted iterations
+reads   [  25% ] 00530/10000 VUs  1m58.7s/8m00.0s
+
+running (1m59.7s), 00545/10000 VUs, 3145 complete and 0 interrupted iterations
+reads   [  25% ] 00545/10000 VUs  1m59.7s/8m00.0s
+
+running (2m00.7s), 00560/10000 VUs, 3260 complete and 0 interrupted iterations
+reads   [  25% ] 00560/10000 VUs  2m00.7s/8m00.0s
+
+running (2m01.7s), 00575/10000 VUs, 3352 complete and 0 interrupted iterations
+reads   [  25% ] 00575/10000 VUs  2m01.7s/8m00.0s
+
+running (2m02.7s), 00590/10000 VUs, 3466 complete and 0 interrupted iterations
+reads   [  26% ] 00590/10000 VUs  2m02.7s/8m00.0s
+
+running (2m03.7s), 00605/10000 VUs, 3570 complete and 0 interrupted iterations
+reads   [  26% ] 00605/10000 VUs  2m03.7s/8m00.0s
+
+running (2m04.7s), 00620/10000 VUs, 3683 complete and 0 interrupted iterations
+reads   [  26% ] 00620/10000 VUs  2m04.7s/8m00.0s
+
+running (2m05.7s), 00635/10000 VUs, 3810 complete and 0 interrupted iterations
+reads   [  26% ] 00635/10000 VUs  2m05.7s/8m00.0s
+
+running (2m06.7s), 00650/10000 VUs, 3945 complete and 0 interrupted iterations
+reads   [  26% ] 00650/10000 VUs  2m06.7s/8m00.0s
+
+running (2m07.7s), 00665/10000 VUs, 4056 complete and 0 interrupted iterations
+reads   [  27% ] 00665/10000 VUs  2m07.7s/8m00.0s
+
+running (2m08.7s), 00680/10000 VUs, 4180 complete and 0 interrupted iterations
+reads   [  27% ] 00680/10000 VUs  2m08.7s/8m00.0s
+
+running (2m09.7s), 00695/10000 VUs, 4304 complete and 0 interrupted iterations
+reads   [  27% ] 00695/10000 VUs  2m09.7s/8m00.0s
+
+running (2m10.7s), 00710/10000 VUs, 4449 complete and 0 interrupted iterations
+reads   [  27% ] 00710/10000 VUs  2m10.7s/8m00.0s
+
+running (2m11.7s), 00725/10000 VUs, 4582 complete and 0 interrupted iterations
+reads   [  27% ] 00725/10000 VUs  2m11.7s/8m00.0s
+
+running (2m12.7s), 00740/10000 VUs, 4726 complete and 0 interrupted iterations
+reads   [  28% ] 00740/10000 VUs  2m12.7s/8m00.0s
+
+running (2m13.7s), 00755/10000 VUs, 4861 complete and 0 interrupted iterations
+reads   [  28% ] 00755/10000 VUs  2m13.7s/8m00.0s
+
+running (2m14.7s), 00770/10000 VUs, 5002 complete and 0 interrupted iterations
+reads   [  28% ] 00770/10000 VUs  2m14.7s/8m00.0s
+
+running (2m15.7s), 00785/10000 VUs, 5156 complete and 0 interrupted iterations
+reads   [  28% ] 00785/10000 VUs  2m15.7s/8m00.0s
+
+running (2m16.7s), 00800/10000 VUs, 5303 complete and 0 interrupted iterations
+reads   [  28% ] 00800/10000 VUs  2m16.7s/8m00.0s
+
+running (2m17.7s), 00815/10000 VUs, 5457 complete and 0 interrupted iterations
+reads   [  29% ] 00815/10000 VUs  2m17.7s/8m00.0s
+
+running (2m18.7s), 00830/10000 VUs, 5621 complete and 0 interrupted iterations
+reads   [  29% ] 00830/10000 VUs  2m18.7s/8m00.0s
+
+running (2m19.7s), 00845/10000 VUs, 5777 complete and 0 interrupted iterations
+reads   [  29% ] 00845/10000 VUs  2m19.7s/8m00.0s
+
+running (2m20.7s), 00860/10000 VUs, 5939 complete and 0 interrupted iterations
+reads   [  29% ] 00860/10000 VUs  2m20.7s/8m00.0s
+
+running (2m21.7s), 00875/10000 VUs, 6110 complete and 0 interrupted iterations
+reads   [  30% ] 00875/10000 VUs  2m21.7s/8m00.0s
+
+running (2m22.7s), 00890/10000 VUs, 6277 complete and 0 interrupted iterations
+reads   [  30% ] 00890/10000 VUs  2m22.7s/8m00.0s
+
+running (2m23.7s), 00905/10000 VUs, 6450 complete and 0 interrupted iterations
+reads   [  30% ] 00905/10000 VUs  2m23.7s/8m00.0s
+
+running (2m24.7s), 00920/10000 VUs, 6630 complete and 0 interrupted iterations
+reads   [  30% ] 00920/10000 VUs  2m24.7s/8m00.0s
+
+running (2m25.7s), 00935/10000 VUs, 6797 complete and 0 interrupted iterations
+reads   [  30% ] 00935/10000 VUs  2m25.7s/8m00.0s
+
+running (2m26.7s), 00950/10000 VUs, 6977 complete and 0 interrupted iterations
+reads   [  31% ] 00950/10000 VUs  2m26.7s/8m00.0s
+
+running (2m27.7s), 00965/10000 VUs, 7169 complete and 0 interrupted iterations
+reads   [  31% ] 00965/10000 VUs  2m27.7s/8m00.0s
+
+running (2m28.7s), 00980/10000 VUs, 7351 complete and 0 interrupted iterations
+reads   [  31% ] 00980/10000 VUs  2m28.7s/8m00.0s
+
+running (2m29.7s), 00995/10000 VUs, 7545 complete and 0 interrupted iterations
+reads   [  31% ] 00995/10000 VUs  2m29.7s/8m00.0s
+
+running (2m30.7s), 01000/10000 VUs, 7733 complete and 0 interrupted iterations
+reads   [  31% ] 01000/10000 VUs  2m30.7s/8m00.0s
+
+running (2m31.7s), 01000/10000 VUs, 7938 complete and 0 interrupted iterations
+reads   [  32% ] 01000/10000 VUs  2m31.7s/8m00.0s
+
+running (2m32.7s), 01000/10000 VUs, 8131 complete and 0 interrupted iterations
+reads   [  32% ] 01000/10000 VUs  2m32.7s/8m00.0s
+
+running (2m33.7s), 01000/10000 VUs, 8330 complete and 0 interrupted iterations
+reads   [  32% ] 01000/10000 VUs  2m33.7s/8m00.0s
+
+running (2m34.7s), 01000/10000 VUs, 8532 complete and 0 interrupted iterations
+reads   [  32% ] 01000/10000 VUs  2m34.7s/8m00.0s
+
+running (2m35.7s), 01000/10000 VUs, 8733 complete and 0 interrupted iterations
+reads   [  32% ] 01000/10000 VUs  2m35.7s/8m00.0s
+
+running (2m36.7s), 01000/10000 VUs, 8923 complete and 0 interrupted iterations
+reads   [  33% ] 01000/10000 VUs  2m36.7s/8m00.0s
+
+running (2m37.7s), 01000/10000 VUs, 9124 complete and 0 interrupted iterations
+reads   [  33% ] 01000/10000 VUs  2m37.7s/8m00.0s
+
+running (2m38.7s), 01000/10000 VUs, 9337 complete and 0 interrupted iterations
+reads   [  33% ] 01000/10000 VUs  2m38.7s/8m00.0s
+
+running (2m39.7s), 01000/10000 VUs, 9532 complete and 0 interrupted iterations
+reads   [  33% ] 01000/10000 VUs  2m39.7s/8m00.0s
+
+running (2m40.7s), 01000/10000 VUs, 9732 complete and 0 interrupted iterations
+reads   [  33% ] 01000/10000 VUs  2m40.7s/8m00.0s
+
+running (2m41.7s), 01000/10000 VUs, 9914 complete and 0 interrupted iterations
+reads   [  34% ] 01000/10000 VUs  2m41.7s/8m00.0s
+
+running (2m42.7s), 01000/10000 VUs, 10132 complete and 0 interrupted iterations
+reads   [  34% ] 01000/10000 VUs  2m42.7s/8m00.0s
+
+running (2m43.7s), 01000/10000 VUs, 10346 complete and 0 interrupted iterations
+reads   [  34% ] 01000/10000 VUs  2m43.7s/8m00.0s
+
+running (2m44.7s), 01000/10000 VUs, 10533 complete and 0 interrupted iterations
+reads   [  34% ] 01000/10000 VUs  2m44.7s/8m00.0s
+
+running (2m45.7s), 01000/10000 VUs, 10729 complete and 0 interrupted iterations
+reads   [  35% ] 01000/10000 VUs  2m45.7s/8m00.0s
+
+running (2m46.7s), 01000/10000 VUs, 10920 complete and 0 interrupted iterations
+reads   [  35% ] 01000/10000 VUs  2m46.7s/8m00.0s
+
+running (2m47.7s), 01000/10000 VUs, 11132 complete and 0 interrupted iterations
+reads   [  35% ] 01000/10000 VUs  2m47.7s/8m00.0s
+
+running (2m48.7s), 01000/10000 VUs, 11337 complete and 0 interrupted iterations
+reads   [  35% ] 01000/10000 VUs  2m48.7s/8m00.0s
+
+running (2m49.7s), 01000/10000 VUs, 11522 complete and 0 interrupted iterations
+reads   [  35% ] 01000/10000 VUs  2m49.7s/8m00.0s
+
+running (2m50.7s), 01000/10000 VUs, 11725 complete and 0 interrupted iterations
+reads   [  36% ] 01000/10000 VUs  2m50.7s/8m00.0s
+
+running (2m51.7s), 01000/10000 VUs, 11928 complete and 0 interrupted iterations
+reads   [  36% ] 01000/10000 VUs  2m51.7s/8m00.0s
+
+running (2m52.7s), 01000/10000 VUs, 12130 complete and 0 interrupted iterations
+reads   [  36% ] 01000/10000 VUs  2m52.7s/8m00.0s
+
+running (2m53.7s), 01000/10000 VUs, 12319 complete and 0 interrupted iterations
+reads   [  36% ] 01000/10000 VUs  2m53.7s/8m00.0s
+
+running (2m54.7s), 01000/10000 VUs, 12528 complete and 0 interrupted iterations
+reads   [  36% ] 01000/10000 VUs  2m54.7s/8m00.0s
+
+running (2m55.7s), 01000/10000 VUs, 12723 complete and 0 interrupted iterations
+reads   [  37% ] 01000/10000 VUs  2m55.7s/8m00.0s
+
+running (2m56.7s), 01000/10000 VUs, 12927 complete and 0 interrupted iterations
+reads   [  37% ] 01000/10000 VUs  2m56.7s/8m00.0s
+
+running (2m57.7s), 01000/10000 VUs, 13128 complete and 0 interrupted iterations
+reads   [  37% ] 01000/10000 VUs  2m57.7s/8m00.0s
+
+running (2m58.7s), 01000/10000 VUs, 13329 complete and 0 interrupted iterations
+reads   [  37% ] 01000/10000 VUs  2m58.7s/8m00.0s
+
+running (2m59.7s), 01000/10000 VUs, 13530 complete and 0 interrupted iterations
+reads   [  37% ] 01000/10000 VUs  2m59.7s/8m00.0s
+
+running (3m00.7s), 01000/10000 VUs, 13720 complete and 0 interrupted iterations
+reads   [  38% ] 01000/10000 VUs  3m00.7s/8m00.0s
+
+running (3m01.7s), 01000/10000 VUs, 13919 complete and 0 interrupted iterations
+reads   [  38% ] 01000/10000 VUs  3m01.7s/8m00.0s
+
+running (3m02.7s), 01000/10000 VUs, 14128 complete and 0 interrupted iterations
+reads   [  38% ] 01000/10000 VUs  3m02.7s/8m00.0s
+
+running (3m03.7s), 01000/10000 VUs, 14331 complete and 0 interrupted iterations
+reads   [  38% ] 01000/10000 VUs  3m03.7s/8m00.0s
+
+running (3m04.7s), 01000/10000 VUs, 14531 complete and 0 interrupted iterations
+reads   [  38% ] 01000/10000 VUs  3m04.7s/8m00.0s
+
+running (3m05.7s), 01000/10000 VUs, 14717 complete and 0 interrupted iterations
+reads   [  39% ] 01000/10000 VUs  3m05.7s/8m00.0s
+
+running (3m06.7s), 01000/10000 VUs, 14918 complete and 0 interrupted iterations
+reads   [  39% ] 01000/10000 VUs  3m06.7s/8m00.0s
+
+running (3m07.7s), 01000/10000 VUs, 15124 complete and 0 interrupted iterations
+reads   [  39% ] 01000/10000 VUs  3m07.7s/8m00.0s
+
+running (3m08.7s), 01000/10000 VUs, 15329 complete and 0 interrupted iterations
+reads   [  39% ] 01000/10000 VUs  3m08.7s/8m00.0s
+
+running (3m09.7s), 01000/10000 VUs, 15517 complete and 0 interrupted iterations
+reads   [  40% ] 01000/10000 VUs  3m09.7s/8m00.0s
+
+running (3m10.7s), 01000/10000 VUs, 15719 complete and 0 interrupted iterations
+reads   [  40% ] 01000/10000 VUs  3m10.7s/8m00.0s
+
+running (3m11.7s), 01000/10000 VUs, 15923 complete and 0 interrupted iterations
+reads   [  40% ] 01000/10000 VUs  3m11.7s/8m00.0s
+
+running (3m12.7s), 01000/10000 VUs, 16118 complete and 0 interrupted iterations
+reads   [  40% ] 01000/10000 VUs  3m12.7s/8m00.0s
+
+running (3m13.7s), 01000/10000 VUs, 16327 complete and 0 interrupted iterations
+reads   [  40% ] 01000/10000 VUs  3m13.7s/8m00.0s
+
+running (3m14.7s), 01000/10000 VUs, 16525 complete and 0 interrupted iterations
+reads   [  41% ] 01000/10000 VUs  3m14.7s/8m00.0s
+
+running (3m15.7s), 01000/10000 VUs, 16720 complete and 0 interrupted iterations
+reads   [  41% ] 01000/10000 VUs  3m15.7s/8m00.0s
+
+running (3m16.7s), 01000/10000 VUs, 16916 complete and 0 interrupted iterations
+reads   [  41% ] 01000/10000 VUs  3m16.7s/8m00.0s
+
+running (3m17.7s), 01000/10000 VUs, 17138 complete and 0 interrupted iterations
+reads   [  41% ] 01000/10000 VUs  3m17.7s/8m00.0s
+
+running (3m18.7s), 01000/10000 VUs, 17323 complete and 0 interrupted iterations
+reads   [  41% ] 01000/10000 VUs  3m18.7s/8m00.0s
+
+running (3m19.7s), 01000/10000 VUs, 17520 complete and 0 interrupted iterations
+reads   [  42% ] 01000/10000 VUs  3m19.7s/8m00.0s
+
+running (3m20.7s), 01000/10000 VUs, 17718 complete and 0 interrupted iterations
+reads   [  42% ] 01000/10000 VUs  3m20.7s/8m00.0s
+
+running (3m21.7s), 01000/10000 VUs, 17918 complete and 0 interrupted iterations
+reads   [  42% ] 01000/10000 VUs  3m21.7s/8m00.0s
+
+running (3m22.7s), 01000/10000 VUs, 18130 complete and 0 interrupted iterations
+reads   [  42% ] 01000/10000 VUs  3m22.7s/8m00.0s
+
+running (3m23.7s), 01000/10000 VUs, 18325 complete and 0 interrupted iterations
+reads   [  42% ] 01000/10000 VUs  3m23.7s/8m00.0s
+
+running (3m24.7s), 01000/10000 VUs, 18524 complete and 0 interrupted iterations
+reads   [  43% ] 01000/10000 VUs  3m24.7s/8m00.0s
+
+running (3m25.7s), 01000/10000 VUs, 18719 complete and 0 interrupted iterations
+reads   [  43% ] 01000/10000 VUs  3m25.7s/8m00.0s
+
+running (3m26.7s), 01000/10000 VUs, 18922 complete and 0 interrupted iterations
+reads   [  43% ] 01000/10000 VUs  3m26.7s/8m00.0s
+
+running (3m27.7s), 01000/10000 VUs, 19132 complete and 0 interrupted iterations
+reads   [  43% ] 01000/10000 VUs  3m27.7s/8m00.0s
+
+running (3m28.7s), 01000/10000 VUs, 19321 complete and 0 interrupted iterations
+reads   [  43% ] 01000/10000 VUs  3m28.7s/8m00.0s
+
+running (3m29.7s), 01000/10000 VUs, 19523 complete and 0 interrupted iterations
+reads   [  44% ] 01000/10000 VUs  3m29.7s/8m00.0s
+
+running (3m30.7s), 01054/10000 VUs, 19722 complete and 0 interrupted iterations
+reads   [  44% ] 01054/10000 VUs  3m30.7s/8m00.0s
+
+running (3m31.7s), 01129/10000 VUs, 19923 complete and 0 interrupted iterations
+reads   [  44% ] 01129/10000 VUs  3m31.7s/8m00.0s
+
+running (3m32.7s), 01204/10000 VUs, 20128 complete and 0 interrupted iterations
+reads   [  44% ] 01204/10000 VUs  3m32.7s/8m00.0s
+
+running (3m33.7s), 01279/10000 VUs, 20332 complete and 0 interrupted iterations
+reads   [  45% ] 01279/10000 VUs  3m33.7s/8m00.0s
+
+running (3m34.7s), 01354/10000 VUs, 20540 complete and 0 interrupted iterations
+reads   [  45% ] 01354/10000 VUs  3m34.7s/8m00.0s
+
+running (3m35.7s), 01429/10000 VUs, 20769 complete and 0 interrupted iterations
+reads   [  45% ] 01429/10000 VUs  3m35.7s/8m00.0s
+
+running (3m36.7s), 01504/10000 VUs, 21053 complete and 0 interrupted iterations
+reads   [  45% ] 01504/10000 VUs  3m36.7s/8m00.0s
+
+running (3m37.7s), 01579/10000 VUs, 21336 complete and 0 interrupted iterations
+reads   [  45% ] 01579/10000 VUs  3m37.7s/8m00.0s
+
+running (3m38.7s), 01654/10000 VUs, 21596 complete and 0 interrupted iterations
+reads   [  46% ] 01654/10000 VUs  3m38.7s/8m00.0s
+
+running (3m39.7s), 01729/10000 VUs, 21877 complete and 0 interrupted iterations
+reads   [  46% ] 01729/10000 VUs  3m39.7s/8m00.0s
+
+running (3m40.7s), 01804/10000 VUs, 22205 complete and 0 interrupted iterations
+reads   [  46% ] 01804/10000 VUs  3m40.7s/8m00.0s
+
+running (3m41.7s), 01879/10000 VUs, 22550 complete and 0 interrupted iterations
+reads   [  46% ] 01879/10000 VUs  3m41.7s/8m00.0s
+
+running (3m42.7s), 01954/10000 VUs, 22911 complete and 0 interrupted iterations
+reads   [  46% ] 01954/10000 VUs  3m42.7s/8m00.0s
+
+running (3m43.7s), 02029/10000 VUs, 23273 complete and 0 interrupted iterations
+reads   [  47% ] 02029/10000 VUs  3m43.7s/8m00.0s
+
+running (3m44.7s), 02104/10000 VUs, 23612 complete and 0 interrupted iterations
+reads   [  47% ] 02104/10000 VUs  3m44.7s/8m00.0s
+
+running (3m45.7s), 02179/10000 VUs, 23995 complete and 0 interrupted iterations
+reads   [  47% ] 02179/10000 VUs  3m45.7s/8m00.0s
+
+running (3m46.7s), 02254/10000 VUs, 24443 complete and 0 interrupted iterations
+reads   [  47% ] 02254/10000 VUs  3m46.7s/8m00.0s
+
+running (3m47.7s), 02329/10000 VUs, 24878 complete and 0 interrupted iterations
+reads   [  47% ] 02329/10000 VUs  3m47.7s/8m00.0s
+
+running (3m48.7s), 02404/10000 VUs, 25285 complete and 0 interrupted iterations
+reads   [  48% ] 02404/10000 VUs  3m48.7s/8m00.0s
+
+running (3m49.7s), 02479/10000 VUs, 25717 complete and 0 interrupted iterations
+reads   [  48% ] 02479/10000 VUs  3m49.7s/8m00.0s
+
+running (3m50.7s), 02554/10000 VUs, 26178 complete and 0 interrupted iterations
+reads   [  48% ] 02554/10000 VUs  3m50.7s/8m00.0s
+
+running (3m51.7s), 02629/10000 VUs, 26672 complete and 0 interrupted iterations
+reads   [  48% ] 02629/10000 VUs  3m51.7s/8m00.0s
+
+running (3m52.7s), 02704/10000 VUs, 27201 complete and 0 interrupted iterations
+reads   [  48% ] 02704/10000 VUs  3m52.7s/8m00.0s
+
+running (3m53.7s), 02779/10000 VUs, 27701 complete and 0 interrupted iterations
+reads   [  49% ] 02779/10000 VUs  3m53.7s/8m00.0s
+
+running (3m54.7s), 02854/10000 VUs, 28210 complete and 0 interrupted iterations
+reads   [  49% ] 02854/10000 VUs  3m54.7s/8m00.0s
+
+running (3m55.7s), 02929/10000 VUs, 28716 complete and 0 interrupted iterations
+reads   [  49% ] 02929/10000 VUs  3m55.7s/8m00.0s
+
+running (3m56.7s), 03004/10000 VUs, 29295 complete and 0 interrupted iterations
+reads   [  49% ] 03004/10000 VUs  3m56.7s/8m00.0s
+
+running (3m57.7s), 03079/10000 VUs, 29912 complete and 0 interrupted iterations
+reads   [  50% ] 03079/10000 VUs  3m57.7s/8m00.0s
+
+running (3m58.7s), 03154/10000 VUs, 30481 complete and 0 interrupted iterations
+reads   [  50% ] 03154/10000 VUs  3m58.7s/8m00.0s
+
+running (3m59.7s), 03229/10000 VUs, 31038 complete and 0 interrupted iterations
+reads   [  50% ] 03229/10000 VUs  3m59.7s/8m00.0s
+
+running (4m00.7s), 03304/10000 VUs, 31646 complete and 0 interrupted iterations
+reads   [  50% ] 03304/10000 VUs  4m00.7s/8m00.0s
+
+running (4m01.7s), 03379/10000 VUs, 32303 complete and 0 interrupted iterations
+reads   [  50% ] 03379/10000 VUs  4m01.7s/8m00.0s
+
+running (4m02.7s), 03454/10000 VUs, 32961 complete and 0 interrupted iterations
+reads   [  51% ] 03454/10000 VUs  4m02.7s/8m00.0s
+
+running (4m03.7s), 03529/10000 VUs, 33614 complete and 0 interrupted iterations
+reads   [  51% ] 03529/10000 VUs  4m03.7s/8m00.0s
+
+running (4m04.7s), 03604/10000 VUs, 34288 complete and 0 interrupted iterations
+reads   [  51% ] 03604/10000 VUs  4m04.7s/8m00.0s
+
+running (4m05.7s), 03679/10000 VUs, 34965 complete and 0 interrupted iterations
+reads   [  51% ] 03679/10000 VUs  4m05.7s/8m00.0s
+
+running (4m06.7s), 03754/10000 VUs, 35646 complete and 0 interrupted iterations
+reads   [  51% ] 03754/10000 VUs  4m06.7s/8m00.0s
+
+running (4m07.7s), 03817/10000 VUs, 36170 complete and 0 interrupted iterations
+reads   [  52% ] 03817/10000 VUs  4m07.7s/8m00.0s
+
+running (4m08.7s), 03904/10000 VUs, 36874 complete and 0 interrupted iterations
+reads   [  52% ] 03904/10000 VUs  4m08.7s/8m00.0s
+
+running (4m09.7s), 03979/10000 VUs, 37699 complete and 0 interrupted iterations
+reads   [  52% ] 03979/10000 VUs  4m09.7s/8m00.0s
+
+running (4m10.8s), 04055/10000 VUs, 38640 complete and 0 interrupted iterations
+reads   [  52% ] 04055/10000 VUs  4m10.8s/8m00.0s
+
+running (4m11.7s), 04129/10000 VUs, 39285 complete and 0 interrupted iterations
+reads   [  52% ] 04129/10000 VUs  4m11.7s/8m00.0s
+
+running (4m12.7s), 04204/10000 VUs, 39896 complete and 0 interrupted iterations
+reads   [  53% ] 04204/10000 VUs  4m12.7s/8m00.0s
+
+running (4m13.7s), 04278/10000 VUs, 40590 complete and 0 interrupted iterations
+reads   [  53% ] 04278/10000 VUs  4m13.7s/8m00.0s
+
+running (4m14.7s), 04354/10000 VUs, 41496 complete and 0 interrupted iterations
+reads   [  53% ] 04354/10000 VUs  4m14.7s/8m00.0s
+
+running (4m15.7s), 04429/10000 VUs, 42454 complete and 0 interrupted iterations
+reads   [  53% ] 04429/10000 VUs  4m15.7s/8m00.0s
+
+running (4m16.7s), 04504/10000 VUs, 43374 complete and 0 interrupted iterations
+reads   [  53% ] 04504/10000 VUs  4m16.7s/8m00.0s
+
+running (4m17.7s), 04579/10000 VUs, 44127 complete and 0 interrupted iterations
+reads   [  54% ] 04579/10000 VUs  4m17.7s/8m00.0s
+
+running (4m18.7s), 04654/10000 VUs, 44872 complete and 0 interrupted iterations
+reads   [  54% ] 04654/10000 VUs  4m18.7s/8m00.0s
+
+running (4m19.7s), 04729/10000 VUs, 45824 complete and 0 interrupted iterations
+reads   [  54% ] 04729/10000 VUs  4m19.7s/8m00.0s
+
+running (4m20.7s), 04804/10000 VUs, 46846 complete and 0 interrupted iterations
+reads   [  54% ] 04804/10000 VUs  4m20.7s/8m00.0s
+
+running (4m21.7s), 04879/10000 VUs, 47849 complete and 0 interrupted iterations
+reads   [  55% ] 04879/10000 VUs  4m21.7s/8m00.0s
+
+running (4m22.7s), 04954/10000 VUs, 48716 complete and 0 interrupted iterations
+reads   [  55% ] 04954/10000 VUs  4m22.7s/8m00.0s
+
+running (4m23.7s), 05027/10000 VUs, 49499 complete and 0 interrupted iterations
+reads   [  55% ] 05027/10000 VUs  4m23.7s/8m00.0s
+
+running (4m24.7s), 05083/10000 VUs, 50001 complete and 0 interrupted iterations
+reads   [  55% ] 05083/10000 VUs  4m24.7s/8m00.0s
+
+running (4m25.8s), 05093/10000 VUs, 50633 complete and 0 interrupted iterations
+reads   [  55% ] 05093/10000 VUs  4m25.8s/8m00.0s
+
+running (4m26.7s), 05093/10000 VUs, 51210 complete and 0 interrupted iterations
+reads   [  56% ] 05093/10000 VUs  4m26.7s/8m00.0s
+
+running (4m27.7s), 05093/10000 VUs, 51838 complete and 0 interrupted iterations
+reads   [  56% ] 05093/10000 VUs  4m27.7s/8m00.0s
+time="2026-12-04T19:42:44Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013a0/history?limit=50\": request timeout"
+
+running (4m28.9s), 05138/10000 VUs, 52662 complete and 0 interrupted iterations
+reads   [  56% ] 05138/10000 VUs  4m28.9s/8m00.0s
+time="2026-12-04T19:42:44Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013ac/history?limit=50\": request timeout"
+time="2026-12-04T19:42:44Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013a3/history?limit=50\": request timeout"
+time="2026-12-04T19:42:44Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000004bc/history?limit=50\": request timeout"
+time="2026-12-04T19:42:44Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000d83\": request timeout"
+time="2026-12-04T19:42:44Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000b07/history?limit=50\": request timeout"
+time="2026-12-04T19:42:44Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x000000000000000000000000000000000000127e/history?limit=50\": request timeout"
+time="2026-12-04T19:42:44Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000133/history?limit=50\": request timeout"
+
+running (4m29.7s), 05138/10000 VUs, 52898 complete and 0 interrupted iterations
+reads   [  56% ] 05138/10000 VUs  4m29.7s/8m00.0s
+
+running (4m31.1s), 05147/10000 VUs, 52918 complete and 0 interrupted iterations
+reads   [  56% ] 05147/10000 VUs  4m31.1s/8m00.0s
+time="2026-12-04T19:42:46Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000f56/history?limit=50\": request timeout"
+time="2026-12-04T19:42:46Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000c5d/history?limit=50\": request timeout"
+time="2026-12-04T19:42:46Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013c5/history?limit=50\": request timeout"
+time="2026-12-04T19:42:46Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000001241/history?limit=50\": request timeout"
+time="2026-12-04T19:42:46Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000c6e/history?limit=50\": request timeout"
+time="2026-12-04T19:42:46Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000007d2/history?limit=50\": request timeout"
+time="2026-12-04T19:42:44Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000f18/history?limit=50\": request timeout"
+time="2026-12-04T19:42:44Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000feb/history?limit=50\": request timeout"
+time="2026-12-04T19:42:44Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x000000000000000000000000000000000000002c/history?limit=50\": request timeout"
+time="2026-12-04T19:42:44Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000007bc/history?limit=50\": request timeout"
+time="2026-12-04T19:42:46Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000001071/history?limit=50\": request timeout"
+time="2026-12-04T19:42:46Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000536/history?limit=50\": request timeout"
+time="2026-12-04T19:42:46Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000798/history?limit=50\": request timeout"
+time="2026-12-04T19:42:46Z" level=warning msg="Request Failed" error="request timeout"
+time="2026-12-04T19:42:46Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x000000000000000000000000000000000000017e/history?limit=50\": request timeout"
+time="2026-12-04T19:42:46Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000007a9/history?limit=50\": request timeout"
+time="2026-12-04T19:42:46Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000007e6/history?limit=50\": request timeout"
+time="2026-12-04T19:42:46Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000009af/history?limit=50\": request timeout"
+time="2026-12-04T19:42:46Z" level=warning msg="Request Failed" error="request timeout"
+time="2026-12-04T19:42:46Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000004c6/history?limit=50\": request timeout"
+time="2026-12-04T19:42:46Z" level=warning msg="Request Failed" error="request timeout"
+time="2026-12-04T19:42:46Z" level=warning msg="Request Failed" error="request timeout"
+time="2026-12-04T19:42:46Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000007a4/history?limit=50\": request timeout"
+time="2026-12-04T19:42:46Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000002b2/history?limit=50\": request timeout"
+time="2026-12-04T19:42:46Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000002f3/history?limit=50\": request timeout"
+time="2026-12-04T19:42:46Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000cea/history?limit=50\": request timeout"
+time="2026-12-04T19:42:46Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x000000000000000000000000000000000000037f\": request timeout"
+time="2026-12-04T19:42:46Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000ca5/history?limit=50\": request timeout"
+time="2026-12-04T19:42:46Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000527/history?limit=50\": request timeout"
+time="2026-12-04T19:42:46Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000003a0\": request timeout"
+
+running (4m31.7s), 05627/10000 VUs, 52965 complete and 0 interrupted iterations
+reads   [  57% ] 05627/10000 VUs  4m31.7s/8m00.0s
+time="2026-12-04T19:42:46Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000007d4/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000009eb/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000571/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000212\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000265/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000003dd/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000051/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000002f2/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000710\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000cbe/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000008c7/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000140/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000287/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x000000000000000000000000000000000000087f/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000000ba\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000000dd/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000006e5\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000009a3/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000c68/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000006d4\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000537/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000002d1/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000146/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000a64/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000ad4/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000e20\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000a45/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000720\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000cf2/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000501/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x000000000000000000000000000000000000099d/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000904/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000dd8\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000009b4/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000dfc\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000221\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x000000000000000000000000000000000000069f\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000000af\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x000000000000000000000000000000000000072c\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000617\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000ba8/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x000000000000000000000000000000000000053e/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000001cc/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013d1/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013ce/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000006a4\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000a26/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000d25/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000006f5\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x000000000000000000000000000000000000078d\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000819/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000901/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000010e7/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000027/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000565/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000181/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000930/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x000000000000000000000000000000000000059b/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013e7/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013d4/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000307/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013cd/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013b2/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000e65\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000dd0\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000db6\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013ab/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000de3\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000f9c/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000cf3/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013b4/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013be/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000e02\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000001125/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000e2c\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000000b9\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013ba/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000463/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000b38/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000c06/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000004ff/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000c36/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000505/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x000000000000000000000000000000000000098a/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013a7/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x000000000000000000000000000000000000052e/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013bd/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000001253/history?limit=50\": request timeout"
+
+running (4m32.7s), 05700/10000 VUs, 53140 complete and 0 interrupted iterations
+reads   [  57% ] 05700/10000 VUs  4m32.7s/8m00.0s
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013b6/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013bb/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x000000000000000000000000000000000000123a/history?limit=50\": request timeout"
+time="2026-12-04T19:42:47Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013c2/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013ad/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000e89\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013b9/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013c1/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013c3/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013a6/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013c6/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013a9/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013a4/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013ca/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000ed3/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013c8/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x000000000000000000000000000000000000139c/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013a8/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000f5c/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000dcd\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000e8d\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013bc/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000f7f/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013cc/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000001299/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000010b7/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000001279/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x000000000000000000000000000000000000117f/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x000000000000000000000000000000000000125c/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000faa/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000012b5/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000001256/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000001004/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013db/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013cf/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013d0/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013da/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000faf/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013dc/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000001062/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013d5/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013d2/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013c7/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x000000000000000000000000000000000000126a/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013c9/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013cb/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013e6/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013e1/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000f8a/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000010eb/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013e4/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013c4/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000001130/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013e2/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013e5/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013b8/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013af/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000f4c/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000012c3/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x00000000000000000000000000000000000013b0/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000fd0/history?limit=50\": request timeout"
+time="2026-12-04T19:42:48Z" level=warning msg="The test has generated metrics with 101502 unique time series, which is higher than the suggested limit of 100000 and could cause high memory usage. Consider not using high-cardinality values like unique IDs as metric tags or, if you need them in the URL, use the name metric tag or URL grouping. See https://grafana.com/docs/k6/latest/using-k6/tags-and-groups/ for details." component=metrics-engine-ingester
+
+running (4m33.7s), 05779/10000 VUs, 53376 complete and 0 interrupted iterations
+reads   [  57% ] 05779/10000 VUs  4m33.7s/8m00.0s
+time="2026-12-04T19:42:49Z" level=warning msg="Request Failed" error="Get \"http://api-perf:8080/v1/accounts/0x0000000000000000000000000000000000000679\": request timeout"
+
+running (4m34.7s), 05842/10000 VUs, 54005 complete and 0 interrupted iterations
+reads   [  57% ] 05842/10000 VUs  4m34.7s/8m00.0s
+
+running (4m35.7s), 05929/10000 VUs, 54913 complete and 0 interrupted iterations
+reads   [  57% ] 05929/10000 VUs  4m35.7s/8m00.0s
+
+running (4m36.7s), 06004/10000 VUs, 55235 complete and 0 interrupted iterations
+reads   [  58% ] 06004/10000 VUs  4m36.7s/8m00.0s
+
+running (4m37.7s), 06079/10000 VUs, 55262 complete and 0 interrupted iterations
+reads   [  58% ] 06079/10000 VUs  4m37.7s/8m00.0s
+
+running (4m38.7s), 06154/10000 VUs, 55894 complete and 0 interrupted iterations
+reads   [  58% ] 06154/10000 VUs  4m38.7s/8m00.0s
+
+running (4m39.7s), 06227/10000 VUs, 56979 complete and 0 interrupted iterations
+reads   [  58% ] 06227/10000 VUs  4m39.7s/8m00.0s
+
+running (4m40.7s), 06281/10000 VUs, 58244 complete and 0 interrupted iterations
+reads   [  58% ] 06281/10000 VUs  4m40.7s/8m00.0s
+
+running (4m41.7s), 06376/10000 VUs, 58769 complete and 0 interrupted iterations
+reads   [  59% ] 06376/10000 VUs  4m41.7s/8m00.0s
+
+running (4m42.7s), 06443/10000 VUs, 59414 complete and 0 interrupted iterations
+reads   [  59% ] 06443/10000 VUs  4m42.7s/8m00.0s
+
+running (4m43.7s), 06529/10000 VUs, 60104 complete and 0 interrupted iterations
+reads   [  59% ] 06529/10000 VUs  4m43.7s/8m00.0s
+
+running (4m44.7s), 06604/10000 VUs, 60813 complete and 0 interrupted iterations
+reads   [  59% ] 06604/10000 VUs  4m44.7s/8m00.0s
+
+running (4m45.7s), 06652/10000 VUs, 61666 complete and 0 interrupted iterations
+reads   [  60% ] 06652/10000 VUs  4m45.8s/8m00.0s
+
+running (4m46.7s), 06754/10000 VUs, 62187 complete and 0 interrupted iterations
+reads   [  60% ] 06754/10000 VUs  4m46.7s/8m00.0s
+
+running (4m47.7s), 06823/10000 VUs, 62890 complete and 0 interrupted iterations
+reads   [  60% ] 06823/10000 VUs  4m47.7s/8m00.0s
+
+running (4m58.9s), 07668/10000 VUs, 66036 complete and 0 interrupted iterations
+reads   [  62% ] 07668/10000 VUs  4m58.9s/8m00.0s
+
+running (4m58.9s), 07668/10000 VUs, 66036 complete and 0 interrupted iterations
+reads   [  62% ] 07668/10000 VUs  4m58.9s/8m00.0s
+
+running (4m59.7s), 07701/10000 VUs, 66537 complete and 0 interrupted iterations
+reads   [  62% ] 07701/10000 VUs  4m59.7s/8m00.0s
+
+running (5m00.7s), 07804/10000 VUs, 67356 complete and 0 interrupted iterations
+reads   [  63% ] 07804/10000 VUs  5m00.7s/8m00.0s
+
+running (5m01.7s), 07879/10000 VUs, 67920 complete and 0 interrupted iterations
+reads   [  63% ] 07879/10000 VUs  5m01.7s/8m00.0s
+
+running (5m02.7s), 07939/10000 VUs, 68553 complete and 0 interrupted iterations
+reads   [  63% ] 07939/10000 VUs  5m02.7s/8m00.0s
+
+running (5m03.7s), 08029/10000 VUs, 69775 complete and 0 interrupted iterations
+reads   [  63% ] 08029/10000 VUs  5m03.7s/8m00.0s
+
+running (5m04.7s), 08105/10000 VUs, 70300 complete and 0 interrupted iterations
+reads   [  63% ] 08105/10000 VUs  5m04.7s/8m00.0s
+
+running (5m05.7s), 08173/10000 VUs, 70463 complete and 0 interrupted iterations
+reads   [  64% ] 08173/10000 VUs  5m05.7s/8m00.0s
+
+running (5m06.7s), 08251/10000 VUs, 70849 complete and 0 interrupted iterations
+reads   [  64% ] 08251/10000 VUs  5m06.7s/8m00.0s
+
+running (5m07.7s), 08329/10000 VUs, 71798 complete and 0 interrupted iterations
+reads   [  64% ] 08329/10000 VUs  5m07.7s/8m00.0s
+
+running (5m08.7s), 08349/10000 VUs, 72358 complete and 0 interrupted iterations
+reads   [  64% ] 08349/10000 VUs  5m08.7s/8m00.0s
+
+running (5m09.7s), 08396/10000 VUs, 72949 complete and 0 interrupted iterations
+reads   [  65% ] 08396/10000 VUs  5m09.7s/8m00.0s
+
+running (5m11.0s), 08477/10000 VUs, 74335 complete and 0 interrupted iterations
+reads   [  65% ] 08477/10000 VUs  5m11.0s/8m00.0s
+
+running (5m11.7s), 08507/10000 VUs, 74751 complete and 0 interrupted iterations
+reads   [  65% ] 08507/10000 VUs  5m11.7s/8m00.0s
+
+running (5m12.9s), 08628/10000 VUs, 74880 complete and 0 interrupted iterations
+reads   [  65% ] 08628/10000 VUs  5m12.9s/8m00.0s
+
+running (5m13.7s), 08773/10000 VUs, 75035 complete and 0 interrupted iterations
+reads   [  65% ] 08773/10000 VUs  5m13.7s/8m00.0s
+
+running (5m14.7s), 08854/10000 VUs, 75450 complete and 0 interrupted iterations
+reads   [  66% ] 08854/10000 VUs  5m14.8s/8m00.0s
+
+running (5m15.8s), 08932/10000 VUs, 76450 complete and 0 interrupted iterations
+reads   [  66% ] 08932/10000 VUs  5m15.8s/8m00.0s
+
+running (5m16.7s), 09004/10000 VUs, 77180 complete and 0 interrupted iterations
+reads   [  66% ] 09004/10000 VUs  5m16.7s/8m00.0s
+
+running (5m17.7s), 09077/10000 VUs, 78019 complete and 0 interrupted iterations
+reads   [  66% ] 09077/10000 VUs  5m17.7s/8m00.0s
+
+running (5m18.7s), 09154/10000 VUs, 78868 complete and 0 interrupted iterations
+reads   [  66% ] 09154/10000 VUs  5m18.7s/8m00.0s
+
+running (5m19.7s), 09229/10000 VUs, 79360 complete and 0 interrupted iterations
+reads   [  67% ] 09229/10000 VUs  5m19.7s/8m00.0s
+
+running (5m20.7s), 09304/10000 VUs, 79836 complete and 0 interrupted iterations
+reads   [  67% ] 09304/10000 VUs  5m20.7s/8m00.0s
+
+running (5m21.7s), 09377/10000 VUs, 80039 complete and 0 interrupted iterations
+reads   [  67% ] 09377/10000 VUs  5m21.7s/8m00.0s
+
+running (5m22.7s), 09422/10000 VUs, 80188 complete and 0 interrupted iterations
+reads   [  67% ] 09422/10000 VUs  5m22.7s/8m00.0s
+
+running (5m23.7s), 09526/10000 VUs, 80320 complete and 0 interrupted iterations
+reads   [  67% ] 09526/10000 VUs  5m23.7s/8m00.0s
+
+running (5m25.8s), 09675/10000 VUs, 80567 complete and 0 interrupted iterations
+reads   [  68% ] 09675/10000 VUs  5m25.8s/8m00.0s
+
+running (5m25.8s), 09675/10000 VUs, 80568 complete and 0 interrupted iterations
+reads   [  68% ] 09675/10000 VUs  5m25.8s/8m00.0s
+
+running (5m26.7s), 09751/10000 VUs, 80776 complete and 0 interrupted iterations
+reads   [  68% ] 09751/10000 VUs  5m26.7s/8m00.0s
+
+running (5m27.9s), 09825/10000 VUs, 81062 complete and 0 interrupted iterations
+reads   [  68% ] 09825/10000 VUs  5m27.9s/8m00.0s
+
+running (5m28.7s), 09896/10000 VUs, 81127 complete and 0 interrupted iterations
+reads   [  68% ] 09896/10000 VUs  5m28.7s/8m00.0s
+
+running (5m29.9s), 09986/10000 VUs, 81264 complete and 0 interrupted iterations
+reads   [  69% ] 09986/10000 VUs  5m29.9s/8m00.0s
+
+running (5m30.7s), 10000/10000 VUs, 81312 complete and 0 interrupted iterations
+reads   [  69% ] 10000/10000 VUs  5m30.7s/8m00.0s
+
+running (5m31.7s), 10000/10000 VUs, 81348 complete and 0 interrupted iterations
+reads   [  69% ] 10000/10000 VUs  5m31.7s/8m00.0s
+
+running (5m32.7s), 10000/10000 VUs, 81368 complete and 0 interrupted iterations
+reads   [  69% ] 10000/10000 VUs  5m32.7s/8m00.0s
+
+running (5m33.7s), 10000/10000 VUs, 81390 complete and 0 interrupted iterations
+reads   [  70% ] 10000/10000 VUs  5m33.7s/8m00.0s
+
+running (5m34.7s), 10000/10000 VUs, 81449 complete and 0 interrupted iterations
+reads   [  70% ] 10000/10000 VUs  5m34.7s/8m00.0s
+
+running (5m35.7s), 10000/10000 VUs, 81666 complete and 0 interrupted iterations
+reads   [  70% ] 10000/10000 VUs  5m35.7s/8m00.0s
+
+running (5m36.8s), 10000/10000 VUs, 82052 complete and 0 interrupted iterations
+reads   [  70% ] 10000/10000 VUs  5m36.8s/8m00.0s
+
+running (5m37.7s), 10000/10000 VUs, 82362 complete and 0 interrupted iterations
+reads   [  70% ] 10000/10000 VUs  5m37.7s/8m00.0s
+
+running (5m38.7s), 10000/10000 VUs, 82841 complete and 0 interrupted iterations
+reads   [  71% ] 10000/10000 VUs  5m38.7s/8m00.0s
+
+running (5m39.7s), 10000/10000 VUs, 83264 complete and 0 interrupted iterations
+reads   [  71% ] 10000/10000 VUs  5m39.7s/8m00.0s
+
+running (5m40.7s), 10000/10000 VUs, 83731 complete and 0 interrupted iterations
+reads   [  71% ] 10000/10000 VUs  5m40.7s/8m00.0s
+
+running (5m41.7s), 10000/10000 VUs, 84493 complete and 0 interrupted iterations
+reads   [  71% ] 10000/10000 VUs  5m41.7s/8m00.0s
+
+running (5m43.2s), 10000/10000 VUs, 86035 complete and 0 interrupted iterations
+reads   [  71% ] 10000/10000 VUs  5m43.2s/8m00.0s
+
+running (5m43.7s), 10000/10000 VUs, 86312 complete and 0 interrupted iterations
+reads   [  72% ] 10000/10000 VUs  5m43.7s/8m00.0s
+
+running (5m44.9s), 10000/10000 VUs, 86825 complete and 0 interrupted iterations
+reads   [  72% ] 10000/10000 VUs  5m44.9s/8m00.0s
+time="2026-12-04T19:44:00Z" level=warning msg="The test has generated metrics with 200587 unique time series, which is higher than the suggested limit of 100000 and could cause high memory usage. Consider not using high-cardinality values like unique IDs as metric tags or, if you need them in the URL, use the name metric tag or URL grouping. See https://grafana.com/docs/k6/latest/using-k6/tags-and-groups/ for details." component=metrics-engine-ingester
+
+running (5m45.7s), 10000/10000 VUs, 87345 complete and 0 interrupted iterations
+reads   [  72% ] 10000/10000 VUs  5m45.7s/8m00.0s
+
+running (5m46.7s), 10000/10000 VUs, 88138 complete and 0 interrupted iterations
+reads   [  72% ] 10000/10000 VUs  5m46.7s/8m00.0s
+
+running (5m47.7s), 10000/10000 VUs, 88733 complete and 0 interrupted iterations
+reads   [  72% ] 10000/10000 VUs  5m47.7s/8m00.0s
+
+running (5m48.7s), 10000/10000 VUs, 89273 complete and 0 interrupted iterations
+reads   [  73% ] 10000/10000 VUs  5m48.7s/8m00.0s
+
+running (5m49.7s), 10000/10000 VUs, 90107 complete and 0 interrupted iterations
+reads   [  73% ] 10000/10000 VUs  5m49.7s/8m00.0s
+
+running (5m50.7s), 10000/10000 VUs, 90552 complete and 0 interrupted iterations
+reads   [  73% ] 10000/10000 VUs  5m50.7s/8m00.0s
+
+running (5m51.7s), 10000/10000 VUs, 91212 complete and 0 interrupted iterations
+reads   [  73% ] 10000/10000 VUs  5m51.7s/8m00.0s
+
+running (5m52.7s), 10000/10000 VUs, 91368 complete and 0 interrupted iterations
+reads   [  73% ] 10000/10000 VUs  5m52.7s/8m00.0s
+
+running (5m53.7s), 10000/10000 VUs, 91729 complete and 0 interrupted iterations
+reads   [  74% ] 10000/10000 VUs  5m53.7s/8m00.0s
+
+running (5m54.7s), 10000/10000 VUs, 92529 complete and 0 interrupted iterations
+reads   [  74% ] 10000/10000 VUs  5m54.7s/8m00.0s
+
+running (5m55.7s), 10000/10000 VUs, 93382 complete and 0 interrupted iterations
+reads   [  74% ] 10000/10000 VUs  5m55.7s/8m00.0s
+
+running (5m56.9s), 10000/10000 VUs, 93842 complete and 0 interrupted iterations
+reads   [  74% ] 10000/10000 VUs  5m56.9s/8m00.0s
+
+running (5m57.7s), 10000/10000 VUs, 94521 complete and 0 interrupted iterations
+reads   [  75% ] 10000/10000 VUs  5m57.7s/8m00.0s
+
+running (5m59.0s), 10000/10000 VUs, 95524 complete and 0 interrupted iterations
+reads   [  75% ] 10000/10000 VUs  5m59.0s/8m00.0s
+
+running (5m59.7s), 10000/10000 VUs, 95848 complete and 0 interrupted iterations
+reads   [  75% ] 10000/10000 VUs  5m59.7s/8m00.0s
+
+running (6m00.7s), 10000/10000 VUs, 96315 complete and 0 interrupted iterations
+reads   [  75% ] 10000/10000 VUs  6m00.7s/8m00.0s
+
+running (6m01.7s), 10000/10000 VUs, 97336 complete and 0 interrupted iterations
+reads   [  75% ] 10000/10000 VUs  6m01.7s/8m00.0s
+
+running (6m02.7s), 10000/10000 VUs, 98077 complete and 0 interrupted iterations
+reads   [  76% ] 10000/10000 VUs  6m02.7s/8m00.0s
+
+running (6m03.7s), 10000/10000 VUs, 98589 complete and 0 interrupted iterations
+reads   [  76% ] 10000/10000 VUs  6m03.7s/8m00.0s
+
+running (6m04.7s), 10000/10000 VUs, 98766 complete and 0 interrupted iterations
+reads   [  76% ] 10000/10000 VUs  6m04.7s/8m00.0s
+
+running (6m05.7s), 10000/10000 VUs, 99008 complete and 0 interrupted iterations
+reads   [  76% ] 10000/10000 VUs  6m05.7s/8m00.0s
+
+running (6m06.7s), 10000/10000 VUs, 99511 complete and 0 interrupted iterations
+reads   [  76% ] 10000/10000 VUs  6m06.7s/8m00.0s
+
+running (6m07.7s), 10000/10000 VUs, 100089 complete and 0 interrupted iterations
+reads   [  77% ] 10000/10000 VUs  6m07.7s/8m00.0s
+
+running (6m08.7s), 10000/10000 VUs, 100503 complete and 0 interrupted iterations
+reads   [  77% ] 10000/10000 VUs  6m08.8s/8m00.0s
+
+running (6m09.7s), 10000/10000 VUs, 100779 complete and 0 interrupted iterations
+reads   [  77% ] 10000/10000 VUs  6m09.7s/8m00.0s
+
+running (6m10.7s), 10000/10000 VUs, 100998 complete and 0 interrupted iterations
+reads   [  77% ] 10000/10000 VUs  6m10.7s/8m00.0s
+
+running (6m11.7s), 10000/10000 VUs, 101221 complete and 0 interrupted iterations
+reads   [  77% ] 10000/10000 VUs  6m11.7s/8m00.0s
+
+running (6m12.7s), 10000/10000 VUs, 101496 complete and 0 interrupted iterations
+reads   [  78% ] 10000/10000 VUs  6m12.7s/8m00.0s
+
+running (6m13.7s), 10000/10000 VUs, 101998 complete and 0 interrupted iterations
+reads   [  78% ] 10000/10000 VUs  6m13.7s/8m00.0s
+
+running (6m14.7s), 10000/10000 VUs, 102441 complete and 0 interrupted iterations
+reads   [  78% ] 10000/10000 VUs  6m14.7s/8m00.0s
+
+running (6m15.7s), 10000/10000 VUs, 102919 complete and 0 interrupted iterations
+reads   [  78% ] 10000/10000 VUs  6m15.7s/8m00.0s
+
+running (6m16.7s), 10000/10000 VUs, 103393 complete and 0 interrupted iterations
+reads   [  78% ] 10000/10000 VUs  6m16.7s/8m00.0s
+
+running (6m17.7s), 10000/10000 VUs, 103948 complete and 0 interrupted iterations
+reads   [  79% ] 10000/10000 VUs  6m17.7s/8m00.0s
+
+running (6m18.7s), 10000/10000 VUs, 104162 complete and 0 interrupted iterations
+reads   [  79% ] 10000/10000 VUs  6m18.7s/8m00.0s
+
+running (6m19.7s), 10000/10000 VUs, 104924 complete and 0 interrupted iterations
+reads   [  79% ] 10000/10000 VUs  6m19.8s/8m00.0s
+
+running (6m20.7s), 10000/10000 VUs, 105419 complete and 0 interrupted iterations
+reads   [  79% ] 10000/10000 VUs  6m20.7s/8m00.0s
+
+running (6m21.7s), 10000/10000 VUs, 106225 complete and 0 interrupted iterations
+reads   [  80% ] 10000/10000 VUs  6m21.7s/8m00.0s
+
+running (6m22.8s), 10000/10000 VUs, 107626 complete and 0 interrupted iterations
+reads   [  80% ] 10000/10000 VUs  6m22.8s/8m00.0s
+
+running (6m23.7s), 10000/10000 VUs, 107954 complete and 0 interrupted iterations
+reads   [  80% ] 10000/10000 VUs  6m23.7s/8m00.0s
+
+running (6m24.7s), 10000/10000 VUs, 108424 complete and 0 interrupted iterations
+reads   [  80% ] 10000/10000 VUs  6m24.7s/8m00.0s
+
+running (6m25.7s), 10000/10000 VUs, 109596 complete and 0 interrupted iterations
+reads   [  80% ] 10000/10000 VUs  6m25.7s/8m00.0s
+
+running (6m27.0s), 10000/10000 VUs, 110905 complete and 0 interrupted iterations
+reads   [  81% ] 10000/10000 VUs  6m27.0s/8m00.0s
+
+running (6m27.7s), 10000/10000 VUs, 111426 complete and 0 interrupted iterations
+reads   [  81% ] 10000/10000 VUs  6m27.7s/8m00.0s
+
+running (6m29.2s), 10000/10000 VUs, 113491 complete and 0 interrupted iterations
+reads   [  81% ] 10000/10000 VUs  6m29.2s/8m00.0s
+
+running (6m29.7s), 10000/10000 VUs, 113590 complete and 0 interrupted iterations
+reads   [  81% ] 10000/10000 VUs  6m29.7s/8m00.0s
+
+running (6m30.7s), 10000/10000 VUs, 114725 complete and 0 interrupted iterations
+reads   [  81% ] 10000/10000 VUs  6m30.8s/8m00.0s
+
+running (6m32.0s), 10000/10000 VUs, 115826 complete and 0 interrupted iterations
+reads   [  82% ] 10000/10000 VUs  6m32.0s/8m00.0s
+
+running (6m32.7s), 10000/10000 VUs, 116374 complete and 0 interrupted iterations
+reads   [  82% ] 10000/10000 VUs  6m32.7s/8m00.0s
+
+running (6m33.7s), 10000/10000 VUs, 116867 complete and 0 interrupted iterations
+reads   [  82% ] 10000/10000 VUs  6m33.7s/8m00.0s
+
+running (6m34.7s), 10000/10000 VUs, 117383 complete and 0 interrupted iterations
+reads   [  82% ] 10000/10000 VUs  6m34.7s/8m00.0s
+
+running (6m35.7s), 10000/10000 VUs, 118037 complete and 0 interrupted iterations
+reads   [  82% ] 10000/10000 VUs  6m35.7s/8m00.0s
+
+running (6m36.7s), 10000/10000 VUs, 118798 complete and 0 interrupted iterations
+reads   [  83% ] 10000/10000 VUs  6m36.7s/8m00.0s
+
+running (6m37.7s), 10000/10000 VUs, 119021 complete and 0 interrupted iterations
+reads   [  83% ] 10000/10000 VUs  6m37.7s/8m00.0s
+
+running (6m38.7s), 10000/10000 VUs, 119823 complete and 0 interrupted iterations
+reads   [  83% ] 10000/10000 VUs  6m38.7s/8m00.0s
+
+running (6m39.7s), 10000/10000 VUs, 120455 complete and 0 interrupted iterations
+reads   [  83% ] 10000/10000 VUs  6m39.7s/8m00.0s
+
+running (6m40.7s), 10000/10000 VUs, 120950 complete and 0 interrupted iterations
+reads   [  83% ] 10000/10000 VUs  6m40.7s/8m00.0s
+
+running (6m41.7s), 10000/10000 VUs, 121420 complete and 0 interrupted iterations
+reads   [  84% ] 10000/10000 VUs  6m41.7s/8m00.0s
+
+running (6m42.7s), 10000/10000 VUs, 121785 complete and 0 interrupted iterations
+reads   [  84% ] 10000/10000 VUs  6m42.7s/8m00.0s
+
+running (6m43.7s), 10000/10000 VUs, 122067 complete and 0 interrupted iterations
+reads   [  84% ] 10000/10000 VUs  6m43.7s/8m00.0s
+
+running (6m44.8s), 10000/10000 VUs, 122291 complete and 0 interrupted iterations
+reads   [  84% ] 10000/10000 VUs  6m44.8s/8m00.0s
+
+running (6m47.0s), 10000/10000 VUs, 122496 complete and 0 interrupted iterations
+reads   [  85% ] 10000/10000 VUs  6m47.0s/8m00.0s
+
+running (6m49.3s), 10000/10000 VUs, 122803 complete and 0 interrupted iterations
+reads   [  85% ] 10000/10000 VUs  6m49.3s/8m00.0s
+
+running (6m51.0s), 10000/10000 VUs, 123119 complete and 0 interrupted iterations
+reads   [  86% ] 10000/10000 VUs  6m51.0s/8m00.0s
+
+running (6m53.3s), 10000/10000 VUs, 123648 complete and 0 interrupted iterations
+reads   [  86% ] 10000/10000 VUs  6m53.3s/8m00.0s
+
+running (6m54.1s), 10000/10000 VUs, 123684 complete and 0 interrupted iterations
+reads   [  86% ] 10000/10000 VUs  6m54.1s/8m00.0s
+
+running (6m57.5s), 10000/10000 VUs, 124840 complete and 0 interrupted iterations
+reads   [  87% ] 10000/10000 VUs  6m57.6s/8m00.0s
+
+running (7m04.0s), 10000/10000 VUs, 127974 complete and 0 interrupted iterations
+reads   [  88% ] 10000/10000 VUs  7m04.0s/8m00.0s
+
+running (7m04.7s), 10000/10000 VUs, 128729 complete and 0 interrupted iterations
+reads   [  88% ] 10000/10000 VUs  7m04.7s/8m00.0s
+
+running (7m05.7s), 10000/10000 VUs, 129144 complete and 0 interrupted iterations
+reads   [  89% ] 10000/10000 VUs  7m05.7s/8m00.0s
+
+running (7m06.7s), 10000/10000 VUs, 129501 complete and 0 interrupted iterations
+reads   [  89% ] 10000/10000 VUs  7m06.7s/8m00.0s
+
+running (7m07.7s), 10000/10000 VUs, 129895 complete and 0 interrupted iterations
+reads   [  89% ] 10000/10000 VUs  7m07.7s/8m00.0s
+
+running (7m08.7s), 10000/10000 VUs, 130860 complete and 0 interrupted iterations
+reads   [  89% ] 10000/10000 VUs  7m08.7s/8m00.0s
+
+running (7m09.7s), 10000/10000 VUs, 131810 complete and 0 interrupted iterations
+reads   [  90% ] 10000/10000 VUs  7m09.7s/8m00.0s
+
+running (7m10.7s), 10000/10000 VUs, 132097 complete and 0 interrupted iterations
+reads   [  90% ] 10000/10000 VUs  7m10.7s/8m00.0s
+
+running (7m11.7s), 10000/10000 VUs, 132134 complete and 0 interrupted iterations
+reads   [  90% ] 10000/10000 VUs  7m11.7s/8m00.0s
+
+running (7m12.7s), 10000/10000 VUs, 132528 complete and 0 interrupted iterations
+reads   [  90% ] 10000/10000 VUs  7m12.7s/8m00.0s
+
+running (7m13.7s), 10000/10000 VUs, 133076 complete and 0 interrupted iterations
+reads   [  90% ] 10000/10000 VUs  7m13.7s/8m00.0s
+
+running (7m14.7s), 10000/10000 VUs, 133665 complete and 0 interrupted iterations
+reads   [  91% ] 10000/10000 VUs  7m14.7s/8m00.0s
+
+running (7m15.7s), 10000/10000 VUs, 134426 complete and 0 interrupted iterations
+reads   [  91% ] 10000/10000 VUs  7m15.8s/8m00.0s
+
+running (7m16.7s), 10000/10000 VUs, 135251 complete and 0 interrupted iterations
+reads   [  91% ] 10000/10000 VUs  7m16.7s/8m00.0s
+
+running (7m17.7s), 10000/10000 VUs, 137068 complete and 0 interrupted iterations
+reads   [  91% ] 10000/10000 VUs  7m17.7s/8m00.0s
+
+running (7m19.0s), 10000/10000 VUs, 138616 complete and 0 interrupted iterations
+reads   [  91% ] 10000/10000 VUs  7m19.0s/8m00.0s
+
+running (7m19.7s), 10000/10000 VUs, 138843 complete and 0 interrupted iterations
+reads   [  92% ] 10000/10000 VUs  7m19.7s/8m00.0s
+
+running (7m20.7s), 10000/10000 VUs, 139107 complete and 0 interrupted iterations
+reads   [  92% ] 10000/10000 VUs  7m20.7s/8m00.0s
+
+running (7m21.7s), 10000/10000 VUs, 139904 complete and 0 interrupted iterations
+reads   [  92% ] 10000/10000 VUs  7m21.7s/8m00.0s
+
+running (7m22.7s), 10000/10000 VUs, 140663 complete and 0 interrupted iterations
+reads   [  92% ] 10000/10000 VUs  7m22.7s/8m00.0s
+
+running (7m23.7s), 10000/10000 VUs, 140907 complete and 0 interrupted iterations
+reads   [  92% ] 10000/10000 VUs  7m23.7s/8m00.0s
+
+running (7m24.7s), 10000/10000 VUs, 141972 complete and 0 interrupted iterations
+reads   [  93% ] 10000/10000 VUs  7m24.7s/8m00.0s
+
+running (7m25.7s), 10000/10000 VUs, 142866 complete and 0 interrupted iterations
+reads   [  93% ] 10000/10000 VUs  7m25.7s/8m00.0s
+
+running (7m26.7s), 10000/10000 VUs, 143637 complete and 0 interrupted iterations
+reads   [  93% ] 10000/10000 VUs  7m26.7s/8m00.0s
+
+running (7m27.7s), 10000/10000 VUs, 144304 complete and 0 interrupted iterations
+reads   [  93% ] 10000/10000 VUs  7m27.7s/8m00.0s
+
+running (7m28.7s), 10000/10000 VUs, 144490 complete and 0 interrupted iterations
+reads   [  93% ] 10000/10000 VUs  7m28.7s/8m00.0s
+
+running (7m29.7s), 10000/10000 VUs, 144687 complete and 0 interrupted iterations
+reads   [  94% ] 10000/10000 VUs  7m29.7s/8m00.0s
+
+running (7m30.7s), 10000/10000 VUs, 144756 complete and 0 interrupted iterations
+reads   [  94% ] 10000/10000 VUs  7m30.7s/8m00.0s
+
+running (7m31.7s), 10000/10000 VUs, 144777 complete and 0 interrupted iterations
+reads   [  94% ] 10000/10000 VUs  7m31.7s/8m00.0s
+
+running (7m32.7s), 10000/10000 VUs, 144791 complete and 0 interrupted iterations
+reads   [  94% ] 10000/10000 VUs  7m32.7s/8m00.0s
+
+running (7m33.7s), 10000/10000 VUs, 144800 complete and 0 interrupted iterations
+reads   [  95% ] 10000/10000 VUs  7m33.7s/8m00.0s
+
+running (7m34.7s), 09999/10000 VUs, 144819 complete and 0 interrupted iterations
+reads   [  95% ] 09999/10000 VUs  7m34.7s/8m00.0s
+
+running (7m35.7s), 09969/10000 VUs, 145028 complete and 0 interrupted iterations
+reads   [  95% ] 09969/10000 VUs  7m35.7s/8m00.0s
+
+running (7m36.7s), 09842/10000 VUs, 145618 complete and 0 interrupted iterations
+reads   [  95% ] 09842/10000 VUs  7m36.7s/8m00.0s
+
+running (7m37.7s), 09718/10000 VUs, 146168 complete and 0 interrupted iterations
+reads   [  95% ] 09718/10000 VUs  7m37.7s/8m00.0s
+
+running (7m39.5s), 09473/10000 VUs, 147078 complete and 0 interrupted iterations
+reads   [  96% ] 09473/10000 VUs  7m39.5s/8m00.0s
+
+running (7m39.7s), 09453/10000 VUs, 147112 complete and 0 interrupted iterations
+reads   [  96% ] 09453/10000 VUs  7m39.7s/8m00.0s
+
+running (7m41.3s), 09167/10000 VUs, 147952 complete and 10 interrupted iterations
+reads   [  96% ] 09167/10000 VUs  7m41.4s/8m00.0s
+
+running (7m41.7s), 09143/10000 VUs, 148010 complete and 14 interrupted iterations
+reads   [  96% ] 09143/10000 VUs  7m41.7s/8m00.0s
+
+running (7m42.7s), 09010/10000 VUs, 148252 complete and 50 interrupted iterations
+reads   [  96% ] 09010/10000 VUs  7m42.7s/8m00.0s
+
+running (7m43.7s), 08728/10000 VUs, 148739 complete and 152 interrupted iterations
+reads   [  97% ] 08728/10000 VUs  7m43.7s/8m00.0s
+
+running (7m44.7s), 08223/10000 VUs, 149552 complete and 349 interrupted iterations
+reads   [  97% ] 08223/10000 VUs  7m44.7s/8m00.0s
+
+running (7m45.7s), 07672/10000 VUs, 150467 complete and 558 interrupted iterations
+reads   [  97% ] 07672/10000 VUs  7m45.7s/8m00.0s
+
+running (7m46.7s), 07201/10000 VUs, 151252 complete and 719 interrupted iterations
+reads   [  97% ] 07201/10000 VUs  7m46.7s/8m00.0s
+
+running (7m47.7s), 06677/10000 VUs, 151902 complete and 971 interrupted iterations
+reads   [  97% ] 06677/10000 VUs  7m47.7s/8m00.0s
+
+running (7m48.7s), 06279/10000 VUs, 152334 complete and 1192 interrupted iterations
+reads   [  98% ] 06279/10000 VUs  7m48.7s/8m00.0s
+
+running (7m49.7s), 06051/10000 VUs, 152387 complete and 1398 interrupted iterations
+reads   [  98% ] 06050/10000 VUs  7m49.7s/8m00.0s
+
+running (7m50.7s), 05536/10000 VUs, 152700 complete and 1761 interrupted iterations
+reads   [  98% ] 05536/10000 VUs  7m50.7s/8m00.0s
+
+running (7m51.7s), 05056/10000 VUs, 153317 complete and 1907 interrupted iterations
+reads   [  98% ] 05056/10000 VUs  7m51.7s/8m00.0s
+
+running (7m52.7s), 04910/10000 VUs, 153396 complete and 2008 interrupted iterations
+reads   [  98% ] 04910/10000 VUs  7m52.7s/8m00.0s
+
+running (7m53.7s), 04504/10000 VUs, 153882 complete and 2134 interrupted iterations
+reads   [  99% ] 04504/10000 VUs  7m53.7s/8m00.0s
+
+running (7m54.7s), 03500/10000 VUs, 155275 complete and 2246 interrupted iterations
+reads   [  99% ] 03500/10000 VUs  7m54.7s/8m00.0s
+
+running (7m55.7s), 02520/10000 VUs, 156692 complete and 2293 interrupted iterations
+reads   [  99% ] 02520/10000 VUs  7m55.7s/8m00.0s
+
+running (7m56.7s), 01719/10000 VUs, 157836 complete and 2303 interrupted iterations
+reads   [  99% ] 01719/10000 VUs  7m56.7s/8m00.0s
+
+running (7m57.7s), 01593/10000 VUs, 158022 complete and 2303 interrupted iterations
+reads   [ 100% ] 01593/10000 VUs  7m57.7s/8m00.0s
+
+running (7m58.7s), 01432/10000 VUs, 158241 complete and 2303 interrupted iterations
+reads   [ 100% ] 01432/10000 VUs  7m58.7s/8m00.0s
+
+running (7m59.7s), 01037/10000 VUs, 158697 complete and 2303 interrupted iterations
+reads   [ 100% ] 01037/10000 VUs  7m59.7s/8m00.0s
+
+running (8m00.7s), 00542/10000 VUs, 159194 complete and 2303 interrupted iterations
+reads ↓ [ 100% ] 00907/10000 VUs  8m0s
+
+running (8m01.7s), 00241/10000 VUs, 159495 complete and 2303 interrupted iterations
+reads ↓ [ 100% ] 00907/10000 VUs  8m0s
+
+running (8m02.7s), 00130/10000 VUs, 159606 complete and 2303 interrupted iterations
+reads ↓ [ 100% ] 00907/10000 VUs  8m0s
+
+running (8m03.7s), 00060/10000 VUs, 159676 complete and 2303 interrupted iterations
+reads ↓ [ 100% ] 00907/10000 VUs  8m0s
+
+running (8m04.7s), 00012/10000 VUs, 159724 complete and 2303 interrupted iterations
+reads ↓ [ 100% ] 00907/10000 VUs  8m0s
+
+running (8m05.7s), 00000/10000 VUs, 159736 complete and 2303 interrupted iterations
+reads ✓ [ 100% ] 00000/10000 VUs  8m0s
+
+     ✗ status 200 and correct identity/data
+      ↳  99% — ✓ 161849 / ✗ 190
+
+     checks.........................: 99.88% 161849 out of 162039
+     data_received..................: 718 MB 1.5 MB/s
+     data_sent......................: 24 MB  49 kB/s
+     http_req_blocked...............: avg=9.72ms   min=0s          med=72.66µs  max=4.37s  p(90)=390.69µs p(95)=1.59ms   p(99)=199.57ms
+     http_req_connecting............: avg=6.7ms    min=0s          med=0s       max=3.78s  p(90)=0s       p(95)=181.94µs p(99)=153.11ms
+     http_req_duration..............: avg=305.85ms min=0s          med=85.55ms  max=8.84s  p(90)=878.07ms p(95)=1.72s    p(99)=2.99s   
+       { expected_response:true }...: avg=301.47ms min=162.08µs    med=85.3ms   max=6.89s  p(90)=870.2ms  p(95)=1.69s    p(99)=2.88s   
+     http_req_failed................: 0.11%  190 out of 162039
+     http_req_receiving.............: avg=8.74ms   min=-14065014ns med=122.83µs max=4.63s  p(90)=2.22ms   p(95)=10.28ms  p(99)=234.03ms
+     http_req_sending...............: avg=41.59ms  min=0s          med=145.16µs max=4.72s  p(90)=77.44ms  p(95)=250.99ms p(99)=726.85ms
+     http_req_tls_handshaking.......: avg=0s       min=0s          med=0s       max=0s     p(90)=0s       p(95)=0s       p(99)=0s      
+     http_req_waiting...............: avg=255.52ms min=0s          med=73.51ms  max=8.69s  p(90)=724.19ms p(95)=1.48s    p(99)=2.47s   
+     http_reqs......................: 162039 333.513933/s
+     iteration_duration.............: avg=10.33s   min=4s          med=9.26s    max=34.73s p(90)=17.93s   p(95)=21.62s   p(99)=24.15s  
+     iterations.....................: 160770 330.902036/s
+   ✗ semantic_correctness...........: 99.88% 161849 out of 162039
+     vus............................: 0      min=0                max=10000
+     vus_max........................: 10000  min=7932             max=10000
+
+
+running (8m05.9s), 00000/10000 VUs, 159736 complete and 2303 interrupted iterations
+reads ✓ [ 100% ] 00000/10000 VUs  8m0s
+time="2026-12-04T19:46:21Z" level=error msg="thresholds on metrics 'semantic_correctness' have been crossed"
+

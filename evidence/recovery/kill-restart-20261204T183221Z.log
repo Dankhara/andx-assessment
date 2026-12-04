@@ -1,0 +1,96 @@
+start 2026-12-04T18:32:21Z
+ Container andx-anvil-1  Running
+--- kill #1 at 18:32:23: checkpoint before kill:
+65 65
+andx-indexer-1
+ Container andx-db-1  Waiting
+ Container andx-db-1  Healthy
+ Container andx-anvil-1  Waiting
+ Container andx-api-1  Waiting
+ Container andx-db-1  Waiting
+ Container andx-anvil-1  Healthy
+ Container andx-db-1  Healthy
+ Container andx-api-1  Healthy
+ Container andx-indexer-1  Starting
+ Container andx-indexer-1  Started
+--- kill #2 at 18:32:27: checkpoint before kill:
+181 181
+andx-indexer-1
+{"sent":150,"head":215}
+ Container andx-db-1  Waiting
+ Container andx-db-1  Healthy
+ Container andx-anvil-1  Waiting
+ Container andx-api-1  Waiting
+ Container andx-db-1  Waiting
+ Container andx-db-1  Healthy
+ Container andx-anvil-1  Healthy
+ Container andx-api-1  Healthy
+ Container andx-indexer-1  Starting
+ Container andx-indexer-1  Started
+--- kill #3 at 18:32:31: checkpoint before kill:
+215 215
+andx-indexer-1
+ Container andx-db-1  Waiting
+ Container andx-db-1  Healthy
+ Container andx-api-1  Waiting
+ Container andx-db-1  Waiting
+ Container andx-anvil-1  Waiting
+ Container andx-anvil-1  Healthy
+ Container andx-db-1  Healthy
+ Container andx-api-1  Healthy
+ Container andx-indexer-1  Starting
+ Container andx-indexer-1  Started
+--- kill #4 at 18:32:35: checkpoint before kill:
+215 215
+andx-indexer-1
+ Container andx-db-1  Waiting
+ Container andx-db-1  Healthy
+ Container andx-api-1  Waiting
+ Container andx-db-1  Waiting
+ Container andx-anvil-1  Waiting
+ Container andx-anvil-1  Healthy
+ Container andx-db-1  Healthy
+ Container andx-api-1  Healthy
+ Container andx-indexer-1  Starting
+ Container andx-indexer-1  Started
+--- kill #5 at 18:32:39: checkpoint before kill:
+215 215
+andx-indexer-1
+ Container andx-db-1  Waiting
+ Container andx-db-1  Healthy
+ Container andx-api-1  Waiting
+ Container andx-db-1  Waiting
+ Container andx-anvil-1  Waiting
+ Container andx-api-1  Healthy
+ Container andx-anvil-1  Healthy
+ Container andx-db-1  Healthy
+ Container andx-indexer-1  Starting
+ Container andx-indexer-1  Started
+--- kill #6 at 18:32:43: checkpoint before kill:
+215 215
+andx-indexer-1
+ Container andx-db-1  Waiting
+ Container andx-db-1  Healthy
+ Container andx-db-1  Waiting
+ Container andx-anvil-1  Waiting
+ Container andx-api-1  Waiting
+ Container andx-anvil-1  Healthy
+ Container andx-db-1  Healthy
+ Container andx-api-1  Healthy
+ Container andx-indexer-1  Starting
+ Container andx-indexer-1  Started
+--- traffic finished; indexer restart log lines:
+{"t":"2026-12-04T18:32:27.308Z","level":"info","msg":"committed","from":146,"to":178,"events":33,"inserted":33,"head":178,"lag":0}
+{"t":"2026-12-04T18:32:27.315Z","level":"info","msg":"committed","from":179,"to":180,"events":2,"inserted":2,"head":180,"lag":0}
+{"t":"2026-12-04T18:32:27.321Z","level":"info","msg":"committed","from":181,"to":181,"events":1,"inserted":1,"head":181,"lag":0}
+{"t":"2026-12-04T18:32:29.946Z","level":"info","msg":"writer lease acquired","chainId":31337,"contract":"0x5fbdb2315678afecb367f032d93f642f64180aa3"}
+{"t":"2026-12-04T18:32:29.983Z","level":"info","msg":"indexer started","chainId":31337,"contract":"0x5fbdb2315678afecb367f032d93f642f64180aa3","rpc":"http://anvil:8545","deployBlock":1}
+{"t":"2026-12-04T18:32:30.085Z","level":"info","msg":"committed","from":182,"to":215,"events":34,"inserted":34,"head":215,"lag":0}
+{"t":"2026-12-04T18:32:33.945Z","level":"info","msg":"writer lease acquired","chainId":31337,"contract":"0x5fbdb2315678afecb367f032d93f642f64180aa3"}
+{"t":"2026-12-04T18:32:33.975Z","level":"info","msg":"indexer started","chainId":31337,"contract":"0x5fbdb2315678afecb367f032d93f642f64180aa3","rpc":"http://anvil:8545","deployBlock":1}
+{"t":"2026-12-04T18:32:37.913Z","level":"info","msg":"writer lease acquired","chainId":31337,"contract":"0x5fbdb2315678afecb367f032d93f642f64180aa3"}
+{"t":"2026-12-04T18:32:37.954Z","level":"info","msg":"indexer started","chainId":31337,"contract":"0x5fbdb2315678afecb367f032d93f642f64180aa3","rpc":"http://anvil:8545","deployBlock":1}
+{"t":"2026-12-04T18:32:41.812Z","level":"info","msg":"writer lease acquired","chainId":31337,"contract":"0x5fbdb2315678afecb367f032d93f642f64180aa3"}
+{"t":"2026-12-04T18:32:41.843Z","level":"info","msg":"indexer started","chainId":31337,"contract":"0x5fbdb2315678afecb367f032d93f642f64180aa3","rpc":"http://anvil:8545","deployBlock":1}
+--- reconcile
+done 2026-12-04T18:32:47Z

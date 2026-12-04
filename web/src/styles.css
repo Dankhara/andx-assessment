@@ -1,0 +1,16 @@
+:root { font-family: system-ui, sans-serif; color: #1b1b1f; background: #f6f6f8; }
+main { max-width: 760px; margin: 2rem auto; padding: 0 1rem; }
+h1 small { font-size: .5em; color: #666; font-weight: normal; }
+section { background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 1rem 1.25rem; margin: 1rem 0; }
+h2 { margin-top: 0; font-size: 1.1rem; }
+.row { display: flex; gap: .5rem; align-items: center; flex-wrap: wrap; }
+label { display: block; margin: .4rem 0; }
+input { padding: .35rem .5rem; font: inherit; min-width: 14rem; }
+button { padding: .4rem .9rem; font: inherit; cursor: pointer; }
+.big { font-size: 1.8rem; margin: .2rem 0; }
+.muted { color: #666; font-size: .9rem; }
+.ok { color: #1a7f37; } .err { color: #b42318; } .warn { color: #9a6700; background: #fff8c5; padding: .4rem .6rem; border-radius: 4px; }
+.notice { background: #ddf4ff; padding: .5rem .75rem; border-radius: 4px; }
+.review dl { display: grid; grid-template-columns: max-content 1fr; gap: .25rem 1rem; }
+.review dt { color: #666; } code { font-size: .85em; word-break: break-all; }
+table { width: 100%; border-collapse: collapse; font-size: .9rem; } td, th { text-align: left; padding: .25rem; border-bottom: 1px solid #eee; }

@@ -1,0 +1,114 @@
+{
+  "file": "evidence/load/full-20261204T193806Z.json.gz",
+  "first": "2026-12-04T19:38:15.525624882Z",
+  "last": "2026-12-04T19:46:14.898438215Z",
+  "dropped_iterations": 0,
+  "breakdown": [
+    {
+      "phase": "ramp",
+      "endpoint": "account",
+      "requests": 13227,
+      "status": {
+        "200": 13196,
+        "0": 31
+      },
+      "p50_ms": 43.64,
+      "p95_ms": 1639.05,
+      "p99_ms": 3540.98,
+      "max_ms": 8847.22,
+      "semantic_ok": "13196/13227"
+    },
+    {
+      "phase": "ramp",
+      "endpoint": "history",
+      "requests": 72182,
+      "status": {
+        "200": 72023,
+        "0": 159
+      },
+      "p50_ms": 36.07,
+      "p95_ms": 1295.72,
+      "p99_ms": 3346.33,
+      "max_ms": 6897.41,
+      "semantic_ok": "72023/72182"
+    },
+    {
+      "phase": "steady-100",
+      "endpoint": "account",
+      "requests": 232,
+      "status": {
+        "200": 232
+      },
+      "p50_ms": 2.85,
+      "p95_ms": 4.34,
+      "p99_ms": 4.91,
+      "max_ms": 8.97,
+      "semantic_ok": "232/232"
+    },
+    {
+      "phase": "steady-100",
+      "endpoint": "history",
+      "requests": 968,
+      "status": {
+        "200": 968
+      },
+      "p50_ms": 2.8,
+      "p95_ms": 4.67,
+      "p99_ms": 6.31,
+      "max_ms": 20.68,
+      "semantic_ok": "968/968"
+    },
+    {
+      "phase": "steady-1000",
+      "endpoint": "account",
+      "requests": 2336,
+      "status": {
+        "200": 2336
+      },
+      "p50_ms": 1.0,
+      "p95_ms": 3.14,
+      "p99_ms": 8.9,
+      "max_ms": 49.46,
+      "semantic_ok": "2336/2336"
+    },
+    {
+      "phase": "steady-1000",
+      "endpoint": "history",
+      "requests": 9639,
+      "status": {
+        "200": 9639
+      },
+      "p50_ms": 1.18,
+      "p95_ms": 3.57,
+      "p99_ms": 10.62,
+      "max_ms": 121.4,
+      "semantic_ok": "9639/9639"
+    },
+    {
+      "phase": "steady-10000",
+      "endpoint": "account",
+      "requests": 12398,
+      "status": {
+        "200": 12398
+      },
+      "p50_ms": 158.43,
+      "p95_ms": 1987.91,
+      "p99_ms": 2554.23,
+      "max_ms": 4100.58,
+      "semantic_ok": "12398/12398"
+    },
+    {
+      "phase": "steady-10000",
+      "endpoint": "history",
+      "requests": 51057,
+      "status": {
+        "200": 51057
+      },
+      "p50_ms": 163.42,
+      "p95_ms": 2041.54,
+      "p99_ms": 2556.87,
+      "max_ms": 4015.23,
+      "semantic_ok": "51057/51057"
+    }
+  ]
+}

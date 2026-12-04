@@ -1,0 +1,102 @@
+No files changed, compilation skipped
+
+Ran 3 tests for test/AndxVault.invariant.t.sol:AndxVaultInvariantTest
+[PASS] invariant_atMostOncePerOwnerNonce() (runs: 128, calls: 8192, reverts: 0)
+
+╭--------------+-----------------+-------+---------+----------╮
+| Contract     | Selector        | Calls | Reverts | Discards |
++=============================================================+
+| VaultHandler | deposit         | 1561  | 0       | 0        |
+|--------------+-----------------+-------+---------+----------|
+| VaultHandler | forceEth        | 1581  | 0       | 0        |
+|--------------+-----------------+-------+---------+----------|
+| VaultHandler | warp            | 1623  | 0       | 0        |
+|--------------+-----------------+-------+---------+----------|
+| VaultHandler | withdrawInvalid | 1739  | 0       | 0        |
+|--------------+-----------------+-------+---------+----------|
+| VaultHandler | withdrawValid   | 1688  | 0       | 0        |
+╰--------------+-----------------+-------+---------+----------╯
+
+Logs:
+  deposits ok           13
+  withdrawals ok        11
+    ...to callback      3
+  invalid attempts      13
+  time warps            11
+
+[PASS] invariant_backingCoversLiability() (runs: 128, calls: 8192, reverts: 0)
+
+╭--------------+-----------------+-------+---------+----------╮
+| Contract     | Selector        | Calls | Reverts | Discards |
++=============================================================+
+| VaultHandler | deposit         | 1561  | 0       | 0        |
+|--------------+-----------------+-------+---------+----------|
+| VaultHandler | forceEth        | 1581  | 0       | 0        |
+|--------------+-----------------+-------+---------+----------|
+| VaultHandler | warp            | 1623  | 0       | 0        |
+|--------------+-----------------+-------+---------+----------|
+| VaultHandler | withdrawInvalid | 1739  | 0       | 0        |
+|--------------+-----------------+-------+---------+----------|
+| VaultHandler | withdrawValid   | 1688  | 0       | 0        |
+╰--------------+-----------------+-------+---------+----------╯
+
+Logs:
+  deposits ok           13
+  withdrawals ok        12
+    ...to callback      6
+  invalid attempts      13
+  time warps            11
+
+[PASS] invariant_modelMatchesBalancesAndNonces() (runs: 128, calls: 8192, reverts: 0)
+
+╭--------------+-----------------+-------+---------+----------╮
+| Contract     | Selector        | Calls | Reverts | Discards |
++=============================================================+
+| VaultHandler | deposit         | 1561  | 0       | 0        |
+|--------------+-----------------+-------+---------+----------|
+| VaultHandler | forceEth        | 1581  | 0       | 0        |
+|--------------+-----------------+-------+---------+----------|
+| VaultHandler | warp            | 1623  | 0       | 0        |
+|--------------+-----------------+-------+---------+----------|
+| VaultHandler | withdrawInvalid | 1739  | 0       | 0        |
+|--------------+-----------------+-------+---------+----------|
+| VaultHandler | withdrawValid   | 1688  | 0       | 0        |
+╰--------------+-----------------+-------+---------+----------╯
+
+Logs:
+  deposits ok           13
+  withdrawals ok        11
+    ...to callback      4
+  invalid attempts      13
+  time warps            11
+
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 2.01s (5.03s CPU time)
+
+Ran 24 tests for test/AndxVault.t.sol:AndxVaultTest
+[PASS] testFuzz_depositWithdraw_exactAccounting(uint96,uint96) (runs: 256, μ: 145147, ~: 145260)
+[PASS] test_callbackRecipient_cannotReenter() (gas: 738195)
+[PASS] test_callbackRecipient_reenterWithNextNonce_blocked() (gas: 759206)
+[PASS] test_chainIdChangeAfterSigning_rejects() (gas: 86162)
+[PASS] test_changedRecipient_amount_deadline_rejected() (gas: 232031)
+[PASS] test_concurrentNonceReuse_onlyOneSucceeds() (gas: 131609)
+[PASS] test_deadlineEqualToBlockTime_ok_oneSecondLate_rejected() (gas: 150677)
+[PASS] test_deposit_creditsExactlyAndEmits() (gas: 72994)
+[PASS] test_deposit_zeroReverts() (gas: 16056)
+[PASS] test_digest_matchesIndependentEip712() (gas: 14367)
+[PASS] test_futureNonce_rejected() (gas: 80662)
+[PASS] test_highS_malleatedSignature_rejected() (gas: 156135)
+[PASS] test_malformedSignatures_rejected() (gas: 138497)
+[PASS] test_plainTransferReverts_forcedEthKeepsBackingAboveLiability() (gas: 113045)
+[PASS] test_precisionAbove2pow53() (gas: 144057)
+[PASS] test_replay_rejected() (gas: 147993)
+[PASS] test_revertingRecipient_revertsWholeCall_stateUnchanged() (gas: 176202)
+[PASS] test_signatureForOtherDeployment_notAccepted() (gas: 801733)
+[PASS] test_twoOwnersIsolated() (gas: 171809)
+[PASS] test_withdraw_happyPath_bySomeoneElse() (gas: 149577)
+[PASS] test_wrongDomainName_wrongVersion_wrongChain_wrongContract_revert() (gas: 131272)
+[PASS] test_wrongSigner_reverts() (gas: 85470)
+[PASS] test_zeroAmount_and_overdraft_rejected() (gas: 129938)
+[PASS] test_zeroOwnerOrRecipient_rejected() (gas: 85576)
+Suite result: ok. 24 passed; 0 failed; 0 skipped; finished in 2.01s (124.63ms CPU time)
+
+Ran 2 test suites in 2.02s (4.02s CPU time): 27 tests passed, 0 failed, 0 skipped (27 total tests)

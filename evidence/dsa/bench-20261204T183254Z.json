@@ -1,0 +1,92 @@
+{
+  "seed": 20261204,
+  "node": "v22.20.0",
+  "hardware": {
+    "cpu": "unknown",
+    "cores": 8,
+    "memBytes": 6213242880,
+    "platform": "linux arm64",
+    "note": "inside Docker Desktop VM"
+  },
+  "gcExposed": true,
+  "results": [
+    {
+      "liveEntries": 10000,
+      "insert": {
+        "ops": 10000,
+        "ms": 18.1,
+        "nsPerOp": 1809
+      },
+      "mutate": {
+        "ops": 100000,
+        "reschedules": 70004,
+        "cancels": 29996,
+        "reinserts": 29996,
+        "ms": 67.9,
+        "nsPerOp": 679
+      },
+      "drain": {
+        "popped": 10000,
+        "ms": 8.3
+      },
+      "heapBytesForLiveEntries": 1307360,
+      "bytesPerEntry": 131,
+      "peakHeapUsedBytes": 7597472
+    },
+    {
+      "liveEntries": 100000,
+      "insert": {
+        "ops": 100000,
+        "ms": 50.9,
+        "nsPerOp": 509
+      },
+      "mutate": {
+        "ops": 100000,
+        "reschedules": 70084,
+        "cancels": 29916,
+        "reinserts": 29916,
+        "ms": 90,
+        "nsPerOp": 900
+      },
+      "drain": {
+        "popped": 100000,
+        "ms": 133.2
+      },
+      "heapBytesForLiveEntries": 12525968,
+      "bytesPerEntry": 125,
+      "peakHeapUsedBytes": 27170664
+    }
+  ],
+  "churn": {
+    "ids": 10,
+    "updates": 1000000,
+    "samples": [
+      {
+        "updates": 200000,
+        "heapUsed": 3612456,
+        "size": 10
+      },
+      {
+        "updates": 400000,
+        "heapUsed": 3625624,
+        "size": 10
+      },
+      {
+        "updates": 600000,
+        "heapUsed": 3632800,
+        "size": 10
+      },
+      {
+        "updates": 800000,
+        "heapUsed": 3632864,
+        "size": 10
+      },
+      {
+        "updates": 1000000,
+        "heapUsed": 3632928,
+        "size": 10
+      }
+    ],
+    "growthBytesFirstToLast": 20472
+  }
+}

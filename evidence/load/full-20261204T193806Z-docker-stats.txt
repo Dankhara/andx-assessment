@@ -1,0 +1,191 @@
+--- 19:38:26
+andx-k6-run-f74d60fbde8d cpu=2.10% mem=1.337GiB / 5.787GiB
+andx-api-perf-1 cpu=4.47% mem=143.7MiB / 5.787GiB
+andx-db-perf-1 cpu=1.72% mem=70.11MiB / 5.787GiB
+--- 19:38:37
+andx-k6-run-f74d60fbde8d cpu=3.11% mem=1.354GiB / 5.787GiB
+andx-api-perf-1 cpu=5.39% mem=148.6MiB / 5.787GiB
+andx-db-perf-1 cpu=2.21% mem=70.54MiB / 5.787GiB
+--- 19:38:47
+andx-k6-run-f74d60fbde8d cpu=4.50% mem=1.376GiB / 5.787GiB
+andx-api-perf-1 cpu=6.23% mem=151.9MiB / 5.787GiB
+andx-db-perf-1 cpu=2.36% mem=74.54MiB / 5.787GiB
+--- 19:38:57
+andx-k6-run-f74d60fbde8d cpu=2.47% mem=1.397GiB / 5.787GiB
+andx-api-perf-1 cpu=3.77% mem=152.2MiB / 5.787GiB
+andx-db-perf-1 cpu=1.75% mem=76.86MiB / 5.787GiB
+--- 19:39:07
+andx-k6-run-f74d60fbde8d cpu=3.81% mem=1.418GiB / 5.787GiB
+andx-api-perf-1 cpu=7.12% mem=152.5MiB / 5.787GiB
+andx-db-perf-1 cpu=1.03% mem=76.89MiB / 5.787GiB
+--- 19:39:17
+andx-k6-run-f74d60fbde8d cpu=3.38% mem=1.436GiB / 5.787GiB
+andx-api-perf-1 cpu=6.06% mem=152.5MiB / 5.787GiB
+andx-db-perf-1 cpu=1.41% mem=76.89MiB / 5.787GiB
+--- 19:39:27
+andx-k6-run-f74d60fbde8d cpu=2.94% mem=1.456GiB / 5.787GiB
+andx-api-perf-1 cpu=3.47% mem=152.7MiB / 5.787GiB
+andx-db-perf-1 cpu=0.80% mem=76.9MiB / 5.787GiB
+--- 19:39:37
+andx-k6-run-f74d60fbde8d cpu=2.94% mem=1.477GiB / 5.787GiB
+andx-api-perf-1 cpu=7.44% mem=153.3MiB / 5.787GiB
+andx-db-perf-1 cpu=0.78% mem=76.91MiB / 5.787GiB
+--- 19:39:47
+andx-k6-run-f74d60fbde8d cpu=7.78% mem=1.505GiB / 5.787GiB
+andx-api-perf-1 cpu=9.65% mem=154.5MiB / 5.787GiB
+andx-db-perf-1 cpu=1.51% mem=77.12MiB / 5.787GiB
+--- 19:39:57
+andx-k6-run-f74d60fbde8d cpu=8.13% mem=1.567GiB / 5.787GiB
+andx-api-perf-1 cpu=10.63% mem=156.7MiB / 5.787GiB
+andx-db-perf-1 cpu=3.58% mem=78.97MiB / 5.787GiB
+--- 19:40:07
+andx-k6-run-f74d60fbde8d cpu=14.63% mem=1.661GiB / 5.787GiB
+andx-api-perf-1 cpu=13.42% mem=158.4MiB / 5.787GiB
+andx-db-perf-1 cpu=3.69% mem=79.26MiB / 5.787GiB
+--- 19:40:17
+andx-k6-run-f74d60fbde8d cpu=18.96% mem=1.674GiB / 5.787GiB
+andx-api-perf-1 cpu=16.75% mem=166.9MiB / 5.787GiB
+andx-db-perf-1 cpu=3.60% mem=81.15MiB / 5.787GiB
+--- 19:40:27
+andx-k6-run-f74d60fbde8d cpu=19.31% mem=1.677GiB / 5.787GiB
+andx-api-perf-1 cpu=21.28% mem=168.6MiB / 5.787GiB
+andx-db-perf-1 cpu=6.06% mem=83.27MiB / 5.787GiB
+--- 19:40:37
+andx-k6-run-f74d60fbde8d cpu=24.90% mem=1.683GiB / 5.787GiB
+andx-api-perf-1 cpu=22.35% mem=171.1MiB / 5.787GiB
+andx-db-perf-1 cpu=5.26% mem=85.36MiB / 5.787GiB
+--- 19:40:47
+andx-k6-run-f74d60fbde8d cpu=29.80% mem=1.846GiB / 5.787GiB
+andx-api-perf-1 cpu=20.88% mem=172.5MiB / 5.787GiB
+andx-db-perf-1 cpu=6.02% mem=85.4MiB / 5.787GiB
+--- 19:40:57
+andx-k6-run-f74d60fbde8d cpu=36.84% mem=2.01GiB / 5.787GiB
+andx-api-perf-1 cpu=18.57% mem=173MiB / 5.787GiB
+andx-db-perf-1 cpu=4.91% mem=91.6MiB / 5.787GiB
+--- 19:41:07
+andx-k6-run-f74d60fbde8d cpu=31.95% mem=2.011GiB / 5.787GiB
+andx-api-perf-1 cpu=15.34% mem=191.5MiB / 5.787GiB
+andx-db-perf-1 cpu=4.16% mem=93.73MiB / 5.787GiB
+--- 19:41:17
+andx-k6-run-f74d60fbde8d cpu=26.81% mem=2.011GiB / 5.787GiB
+andx-api-perf-1 cpu=26.19% mem=192.5MiB / 5.787GiB
+andx-db-perf-1 cpu=5.50% mem=93.71MiB / 5.787GiB
+--- 19:41:27
+andx-k6-run-f74d60fbde8d cpu=26.55% mem=2.011GiB / 5.787GiB
+andx-api-perf-1 cpu=16.54% mem=192.7MiB / 5.787GiB
+andx-db-perf-1 cpu=5.23% mem=87.48MiB / 5.787GiB
+--- 19:41:37
+andx-k6-run-f74d60fbde8d cpu=32.34% mem=2.058GiB / 5.787GiB
+andx-api-perf-1 cpu=19.45% mem=193.7MiB / 5.787GiB
+andx-db-perf-1 cpu=8.77% mem=87.47MiB / 5.787GiB
+--- 19:41:47
+andx-k6-run-f74d60fbde8d cpu=55.92% mem=2.132GiB / 5.787GiB
+andx-api-perf-1 cpu=47.36% mem=197MiB / 5.787GiB
+andx-db-perf-1 cpu=10.13% mem=90.92MiB / 5.787GiB
+--- 19:41:57
+andx-k6-run-f74d60fbde8d cpu=55.10% mem=2.135GiB / 5.787GiB
+andx-api-perf-1 cpu=35.47% mem=203.3MiB / 5.787GiB
+andx-db-perf-1 cpu=12.01% mem=92.12MiB / 5.787GiB
+--- 19:42:07
+andx-k6-run-f74d60fbde8d cpu=110.88% mem=2.269GiB / 5.787GiB
+andx-api-perf-1 cpu=54.06% mem=235.5MiB / 5.787GiB
+andx-db-perf-1 cpu=15.38% mem=106.6MiB / 5.787GiB
+--- 19:42:17
+andx-k6-run-f74d60fbde8d cpu=100.92% mem=2.375GiB / 5.787GiB
+andx-api-perf-1 cpu=54.71% mem=239.1MiB / 5.787GiB
+andx-db-perf-1 cpu=22.60% mem=106.8MiB / 5.787GiB
+--- 19:42:27
+andx-k6-run-f74d60fbde8d cpu=257.09% mem=2.898GiB / 5.787GiB
+andx-api-perf-1 cpu=114.28% mem=250.2MiB / 5.787GiB
+andx-db-perf-1 cpu=54.52% mem=145.5MiB / 5.787GiB
+--- 19:42:37
+andx-k6-run-f74d60fbde8d cpu=436.04% mem=3.169GiB / 5.787GiB
+andx-api-perf-1 cpu=111.15% mem=259.1MiB / 5.787GiB
+andx-db-perf-1 cpu=39.71% mem=145.4MiB / 5.787GiB
+--- 19:42:48
+andx-k6-run-f74d60fbde8d cpu=506.33% mem=3.495GiB / 5.787GiB
+andx-api-perf-1 cpu=107.20% mem=311.7MiB / 5.787GiB
+andx-db-perf-1 cpu=49.59% mem=146.5MiB / 5.787GiB
+--- 19:42:58
+andx-k6-run-f74d60fbde8d cpu=422.93% mem=3.509GiB / 5.787GiB
+andx-api-perf-1 cpu=181.43% mem=327.1MiB / 5.787GiB
+andx-db-perf-1 cpu=79.63% mem=146.4MiB / 5.787GiB
+--- 19:43:09
+andx-k6-run-f74d60fbde8d cpu=518.03% mem=3.572GiB / 5.787GiB
+andx-api-perf-1 cpu=112.47% mem=333.6MiB / 5.787GiB
+andx-db-perf-1 cpu=46.02% mem=147.6MiB / 5.787GiB
+--- 19:43:20
+andx-k6-run-f74d60fbde8d cpu=461.13% mem=3.712GiB / 5.787GiB
+andx-api-perf-1 cpu=184.54% mem=343.6MiB / 5.787GiB
+andx-db-perf-1 cpu=80.51% mem=148.6MiB / 5.787GiB
+--- 19:43:31
+andx-k6-run-f74d60fbde8d cpu=425.20% mem=3.737GiB / 5.787GiB
+andx-api-perf-1 cpu=175.53% mem=353MiB / 5.787GiB
+andx-db-perf-1 cpu=89.85% mem=149.3MiB / 5.787GiB
+--- 19:43:43
+andx-k6-run-f74d60fbde8d cpu=495.81% mem=4.009GiB / 5.787GiB
+andx-api-perf-1 cpu=44.25% mem=357.8MiB / 5.787GiB
+andx-db-perf-1 cpu=27.10% mem=149MiB / 5.787GiB
+--- 19:43:54
+andx-k6-run-f74d60fbde8d cpu=364.24% mem=4.191GiB / 5.787GiB
+andx-api-perf-1 cpu=124.73% mem=320.1MiB / 5.787GiB
+andx-db-perf-1 cpu=82.62% mem=144MiB / 5.787GiB
+--- 19:44:06
+andx-k6-run-f74d60fbde8d cpu=540.78% mem=4.254GiB / 5.787GiB
+andx-api-perf-1 cpu=40.08% mem=306.1MiB / 5.787GiB
+andx-db-perf-1 cpu=22.12% mem=145.3MiB / 5.787GiB
+--- 19:44:17
+andx-k6-run-f74d60fbde8d cpu=509.82% mem=4.273GiB / 5.787GiB
+andx-api-perf-1 cpu=71.64% mem=299.7MiB / 5.787GiB
+andx-db-perf-1 cpu=32.22% mem=145.8MiB / 5.787GiB
+--- 19:44:28
+andx-k6-run-f74d60fbde8d cpu=470.12% mem=4.482GiB / 5.787GiB
+andx-api-perf-1 cpu=134.69% mem=269.2MiB / 5.787GiB
+andx-db-perf-1 cpu=51.07% mem=108.9MiB / 5.787GiB
+--- 19:44:39
+andx-k6-run-f74d60fbde8d cpu=389.96% mem=4.488GiB / 5.787GiB
+andx-api-perf-1 cpu=200.11% mem=281.2MiB / 5.787GiB
+andx-db-perf-1 cpu=84.42% mem=98.79MiB / 5.787GiB
+--- 19:44:50
+andx-k6-run-f74d60fbde8d cpu=407.60% mem=4.501GiB / 5.787GiB
+andx-api-perf-1 cpu=65.21% mem=281.9MiB / 5.787GiB
+andx-db-perf-1 cpu=29.30% mem=97.15MiB / 5.787GiB
+--- 19:45:01
+andx-k6-run-f74d60fbde8d cpu=568.67% mem=4.542GiB / 5.787GiB
+andx-api-perf-1 cpu=59.02% mem=273.2MiB / 5.787GiB
+andx-db-perf-1 cpu=22.19% mem=96.31MiB / 5.787GiB
+--- 19:45:12
+andx-k6-run-f74d60fbde8d cpu=529.43% mem=4.543GiB / 5.787GiB
+andx-api-perf-1 cpu=132.55% mem=251.5MiB / 5.787GiB
+andx-db-perf-1 cpu=51.42% mem=94.23MiB / 5.787GiB
+--- 19:45:23
+andx-k6-run-f74d60fbde8d cpu=504.18% mem=4.572GiB / 5.787GiB
+andx-api-perf-1 cpu=21.92% mem=238.6MiB / 5.787GiB
+andx-db-perf-1 cpu=7.55% mem=94.91MiB / 5.787GiB
+--- 19:45:35
+andx-k6-run-f74d60fbde8d cpu=452.57% mem=4.568GiB / 5.787GiB
+andx-api-perf-1 cpu=140.37% mem=242.3MiB / 5.787GiB
+andx-db-perf-1 cpu=56.05% mem=95.89MiB / 5.787GiB
+--- 19:45:46
+andx-k6-run-f74d60fbde8d cpu=590.87% mem=4.572GiB / 5.787GiB
+andx-api-perf-1 cpu=17.28% mem=238.6MiB / 5.787GiB
+andx-db-perf-1 cpu=8.58% mem=95.68MiB / 5.787GiB
+--- 19:45:57
+andx-k6-run-f74d60fbde8d cpu=437.03% mem=4.593GiB / 5.787GiB
+andx-api-perf-1 cpu=91.94% mem=237.4MiB / 5.787GiB
+andx-db-perf-1 cpu=46.57% mem=94.79MiB / 5.787GiB
+--- 19:46:08
+andx-k6-run-f74d60fbde8d cpu=259.96% mem=4.564GiB / 5.787GiB
+andx-api-perf-1 cpu=117.30% mem=226.2MiB / 5.787GiB
+andx-db-perf-1 cpu=47.63% mem=93.07MiB / 5.787GiB
+--- 19:46:18
+andx-k6-run-f74d60fbde8d cpu=78.87% mem=4.613GiB / 5.787GiB
+andx-api-perf-1 cpu=1.15% mem=191MiB / 5.787GiB
+andx-db-perf-1 cpu=1.14% mem=101.1MiB / 5.787GiB
+--- 19:46:29
+andx-api-perf-1 cpu=1.40% mem=153.1MiB / 5.787GiB
+andx-db-perf-1 cpu=0.10% mem=101.1MiB / 5.787GiB
+--- 19:46:40
+andx-api-perf-1 cpu=0.65% mem=126.1MiB / 5.787GiB
+andx-db-perf-1 cpu=2.36% mem=67.75MiB / 5.787GiB
+--- 19:46:50

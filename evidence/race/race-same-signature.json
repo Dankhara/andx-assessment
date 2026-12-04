@@ -1,0 +1,138 @@
+{
+  "generatedAt": "2026-12-04T19:54:31.178Z",
+  "scenario": "20 concurrent submissions of one signed withdrawal, distinct pre-funded submitters, one block",
+  "block": 18,
+  "statuses": [
+    {
+      "tx": "0x7cb70ac2d7aa81852065c105914e462e4cb3d98bb9a9c296de7df4d5e073fe0b",
+      "from": "0xbcd4042de499d14e55001ccbb24a551f3b954096",
+      "status": "reverted",
+      "txIndex": 2
+    },
+    {
+      "tx": "0xeb101cf38880b23f1cc4c7cb22aa0fb37506ecd2cef8cc5f92a6f07ebe5923eb",
+      "from": "0x71be63f3384f5fb98995898a86b02fb2426c5788",
+      "status": "reverted",
+      "txIndex": 15
+    },
+    {
+      "tx": "0x3a8f66922e8a1d2ec95a5435b4fe0135e0eec9530cdeeed8bf5ce1ea5860a62d",
+      "from": "0xfabb0ac9d68b0b445fb7357272ff202c5651694a",
+      "status": "success",
+      "txIndex": 0
+    },
+    {
+      "tx": "0x56421a3894a85bb7d7dd658560f61556c8b30841596855c2838e4af2db7b151d",
+      "from": "0x1cbd3b2770909d4e10f157cabc84c7264073c9ec",
+      "status": "reverted",
+      "txIndex": 16
+    },
+    {
+      "tx": "0xe08cbe8729db44a18bf3ba5b4229bd81e223c483c09e3ad27c58914c74518f1b",
+      "from": "0xdf3e18d64bc6a983f673ab319ccae4f1a57c7097",
+      "status": "reverted",
+      "txIndex": 1
+    },
+    {
+      "tx": "0xfc7a1166bbaa08daa3061209ae7011d39573102ff7c12c116f873f706acc7270",
+      "from": "0xcd3b766ccdd6ae721141f452c550ca635964ce71",
+      "status": "reverted",
+      "txIndex": 17
+    },
+    {
+      "tx": "0x2797e6ea32588c0d4b4cd6e330feba06ba1c4484124b2fce62e6454ec813fda2",
+      "from": "0x2546bcd3c84621e976d8185a91a922ae77ecec30",
+      "status": "reverted",
+      "txIndex": 9
+    },
+    {
+      "tx": "0x57f14a16b63f408f0cb51ac4668495c2d731255617deb3fa558f238ea6aa7ae2",
+      "from": "0xbda5747bfd65f08deb54cb465eb87d40e51b197e",
+      "status": "reverted",
+      "txIndex": 11
+    },
+    {
+      "tx": "0x4a97999c0f298decbd4ebca72317078697265611366f56713d30274f1c876d7d",
+      "from": "0xdd2fd4581271e230360230f9337d5c0430bf44c0",
+      "status": "reverted",
+      "txIndex": 4
+    },
+    {
+      "tx": "0xa66fbf09219d922a61fbc64c00b1d176f9c70d4490e548218dd4b8a1298855e6",
+      "from": "0x8626f6940e2eb28930efb4cef49b2d1f2c9c1199",
+      "status": "reverted",
+      "txIndex": 19
+    },
+    {
+      "tx": "0x07d904e3cc83e1e9057c1707c78397d1dec40befdba0eb6291734d52086f7561",
+      "from": "0x09db0a93b389bef724429898f539aeb7ac2dd55f",
+      "status": "reverted",
+      "txIndex": 5
+    },
+    {
+      "tx": "0xa781fb18018e49385369ab269d42aa88fdcd64ff41fab4df9dac319f6ad12e2e",
+      "from": "0x02484cb50aac86eae85610d6f4bf026f30f6627d",
+      "status": "reverted",
+      "txIndex": 3
+    },
+    {
+      "tx": "0x82cc1b9a2a4be5475dd78d85500d665a9f2f945e523c171d15fd0c9bba6cc962",
+      "from": "0x08135da0a343e492fa2d4282f2ae34c6c5cc1bbe",
+      "status": "reverted",
+      "txIndex": 7
+    },
+    {
+      "tx": "0xac511244d570e58e92c2a1b6df897604f0506688c9703157f470b7e16018fe9f",
+      "from": "0x5e661b79fe2d3f6ce70f5aac07d8cd9abb2743f1",
+      "status": "reverted",
+      "txIndex": 6
+    },
+    {
+      "tx": "0x4e3a77a0663f026632c5e66aec0b6d4b89d8c67c4bebd0666d6729dd40944746",
+      "from": "0x61097ba76cd906d2ba4fd106e757f7eb455fc295",
+      "status": "reverted",
+      "txIndex": 18
+    },
+    {
+      "tx": "0x20ebac014c5bcb76828fe71124cf67d49d40a58e35ec15d753298a623888d56b",
+      "from": "0xdf37f81daad2b0327a0a50003740e1c935c70913",
+      "status": "reverted",
+      "txIndex": 8
+    },
+    {
+      "tx": "0x8d2d163a53303f17b7408a2a44dc9ab960565069b9e6c171d69dc10a35d65961",
+      "from": "0x553bc17a05702530097c3677091c5bb47a3a7931",
+      "status": "reverted",
+      "txIndex": 10
+    },
+    {
+      "tx": "0x56a60a89e6fd83cc1024cac8dda055ea051b5aea6b644610c2e8ce197b4aabe6",
+      "from": "0x87bdce72c06c21cd96219bd8521bdf1f42c78b5e",
+      "status": "reverted",
+      "txIndex": 14
+    },
+    {
+      "tx": "0x6d2563b8952839880974dc069e1ef86545b1a6d5faa2f980521315e35db0ec53",
+      "from": "0x40fc963a729c542424cd800349a7e4ecc4896624",
+      "status": "reverted",
+      "txIndex": 12
+    },
+    {
+      "tx": "0xfa1290b403c7fea9e4889de85684ceb95c67871e7fe25e7802e2e476cdeacad9",
+      "from": "0x9dcce783b6464611f38631e6c851bf441907c710",
+      "status": "reverted",
+      "txIndex": 13
+    }
+  ],
+  "successCount": 1,
+  "recipientDeltaWei": "4000000000000000000",
+  "emittedWithdrawnEvents": 1,
+  "ownerOnchain": {
+    "balance": "6000000000000000000",
+    "nonce": "1"
+  },
+  "ownerProjected": {
+    "balance": "6000000000000000000",
+    "nonce": "1"
+  }
+}

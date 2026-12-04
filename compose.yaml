@@ -1,0 +1,248 @@
+# AndX vault local stack. All ports bind to loopback only. No privileged containers, no docker socket.
+# Image versions are pinned (see README "Versions"); nothing uses :latest.
+name: andx
+
+x-backend: &backend
+  build:
+    context: .
+    dockerfile: backend/Dockerfile
+  image: andx-backend:local
+  init: true
+  volumes:
+    - deploy-data:/deploy
+  environment: &backend-env
+    DATABASE_URL: postgres://andx:andx-local-only@db:5432/andx
+    RPC_URL: http://anvil:8545
+    CHAIN_ID: "31337"
+    DEPLOYMENTS_PATH: /deploy/deployments.json
+    CURSOR_SECRET: local-test-only-cursor-secret
+
+services:
+  anvil:
+    image: ghcr.io/foundry-rs/foundry:v1.4.0
+    user: root
+    entrypoint: ["anvil"]
+    # Automine; state (incl. block history/hashes) persisted to the named volume and reloaded on start.
+    command: ["--host", "0.0.0.0", "--chain-id", "31337", "--accounts", "30", "--balance", "10000",
+              "--state", "/data/state.json", "--state-interval", "2", "--preserve-historical-states"]
+    stop_grace_period: 20s
+    volumes:
+      - anvil-data:/data
+    ports:
+      - "127.0.0.1:8545:8545"
+    healthcheck:
+      test: ["CMD", "cast", "block-number", "--rpc-url", "http://127.0.0.1:8545"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  db:
+    image: postgres:17.6-alpine
+    environment:
+      POSTGRES_USER: andx
+      POSTGRES_PASSWORD: andx-local-only   # dummy, local-only
+      POSTGRES_DB: andx
+    volumes:
+      - pg-data:/var/lib/postgresql/data
+      - ./docker/db-init/01-roles.sql:/docker-entrypoint-initdb.d/01-roles.sql:ro
+      - ./docker/db-init/02-test-db.sql:/docker-entrypoint-initdb.d/02-test-db.sql:ro
+    ports:
+      - "127.0.0.1:55432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U andx -d andx"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  db-perf:
+    image: postgres:17.6-alpine
+    profiles: ["perf"]
+    command: ["postgres", "-c", "max_connections=200", "-c", "shared_buffers=256MB"]
+    environment:
+      POSTGRES_USER: andx
+      POSTGRES_PASSWORD: andx-local-only
+      POSTGRES_DB: andx_perf
+    volumes:
+      - pg-perf-data:/var/lib/postgresql/data
+      - ./docker/db-init/01-roles.sql:/docker-entrypoint-initdb.d/01-roles.sql:ro
+    ports:
+      - "127.0.0.1:55433:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U andx -d andx_perf"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  api:
+    <<: *backend
+    command: ["node", "dist/src/api/main.js"]
+    environment:
+      <<: *backend-env
+      DATABASE_URL: postgres://andx_reader:andx-reader-local-only@db:5432/andx   # read-only role
+      API_WORKERS: "2"     # Node cluster processes; DB connections = API_WORKERS x DB_POOL_MAX
+      DB_POOL_MAX: "10"
+      APP_NAME: andx-api
+    depends_on:
+      db: { condition: service_healthy }
+    ports:
+      - "127.0.0.1:8080:8080"
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8080/health"]
+      interval: 3s
+      timeout: 3s
+      retries: 40
+    restart: unless-stopped
+
+  indexer:
+    <<: *backend
+    command: ["node", "dist/src/indexer/main.js"]
+    environment:
+      <<: *backend-env
+      APP_NAME: andx-indexer
+    depends_on:
+      db: { condition: service_healthy }
+      anvil: { condition: service_healthy }
+    stop_grace_period: 15s
+    restart: unless-stopped
+
+  web:
+    build:
+      context: .
+      dockerfile: web/Dockerfile
+    image: andx-web:local
+    depends_on:
+      api: { condition: service_healthy }
+    ports:
+      - "127.0.0.1:5173:80"
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1/"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  # ---- tools (run on demand) ----
+  seed:
+    <<: *backend
+    profiles: ["tools"]
+    command: ["node", "dist/src/seed/deploy.js"]
+    environment:
+      <<: *backend-env
+      DEPLOYMENTS_COPY_PATH: /repo-out/deployments.json
+    volumes:
+      - deploy-data:/deploy
+      - ./:/repo-out
+    user: root
+    depends_on:
+      anvil: { condition: service_healthy }
+
+  dsa:
+    <<: *backend
+    profiles: ["tools"]
+    command: ["node", "dist/src/dsa/adapter.js"]
+    volumes: []
+    depends_on: []
+
+  api-perf:
+    <<: *backend
+    profiles: ["perf"]
+    command: ["node", "dist/src/api/main.js"]
+    environment:
+      DATABASE_URL: postgres://andx_reader:andx-reader-local-only@db-perf:5432/andx_perf
+      NAMESPACE_CONTRACT: "0x5e7e000000000000000000000000000000005e7e"   # SYNTHETIC dataset
+      CHAIN_ID: "31337"
+      API_WORKERS: "4"     # leaves CPU for PostgreSQL and the k6 generator on the same machine
+      DB_POOL_MAX: "10"    # 4 x 10 = 40 connections (max_connections=200)
+      RATE_LIMIT_PER_MIN: "1000000"   # perf run measures capacity, not the abuse limiter
+      CURSOR_SECRET: local-test-only-cursor-secret
+      APP_NAME: andx-api-perf
+    volumes: []
+    depends_on:
+      db-perf: { condition: service_healthy }
+    ports:
+      - "127.0.0.1:8081:8080"
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8080/health"]
+      interval: 3s
+      timeout: 3s
+      retries: 40
+
+  perf-seed:
+    <<: *backend
+    profiles: ["perf"]
+    command: ["node", "dist/src/seed/perfSeed.js"]
+    environment:
+      DATABASE_URL: postgres://andx:andx-local-only@db-perf:5432/andx_perf
+      DB_STATEMENT_TIMEOUT_MS: "600000"
+    volumes: []
+    depends_on:
+      db-perf: { condition: service_healthy }
+
+  # Dedicated, non-persistent chain for automated tests (never the demo chain).
+  anvil-test:
+    image: ghcr.io/foundry-rs/foundry:v1.4.0
+    profiles: ["test"]
+    entrypoint: ["anvil"]
+    command: ["--host", "0.0.0.0", "--chain-id", "31337", "--accounts", "30", "--balance", "10000"]
+    healthcheck:
+      test: ["CMD", "cast", "block-number", "--rpc-url", "http://127.0.0.1:8545"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  test-backend:
+    <<: *backend
+    profiles: ["test"]
+    command: ["npx", "vitest", "run"]
+    user: root
+    environment:
+      TEST_DATABASE_URL: postgres://andx:andx-local-only@db:5432/andx_test
+      TEST_RPC_URL: http://anvil-test:8545
+      LOG_LEVEL: silent
+      NODE_ENV: test
+    volumes:
+      - ./evidence:/app/evidence
+    depends_on:
+      db: { condition: service_healthy }
+      anvil-test: { condition: service_healthy }
+
+  test-web:
+    build:
+      context: .
+      dockerfile: web/Dockerfile
+      target: build
+    image: andx-web-build:local
+    profiles: ["test"]
+    working_dir: /web
+    command: ["npx", "vitest", "run"]
+    environment:
+      VITEST_JSON: /evidence/tests/web-vitest.json
+    volumes:
+      - ./evidence:/evidence
+
+  forge:
+    image: ghcr.io/foundry-rs/foundry:v1.4.0
+    profiles: ["test"]
+    user: root
+    working_dir: /work
+    entrypoint: ["forge"]
+    environment:
+      HOME: /root
+    volumes:
+      - ./contracts:/work
+      - foundry-home:/root
+
+  k6:
+    image: grafana/k6:0.55.0
+    profiles: ["tools"]
+    user: root
+    working_dir: /scripts
+    volumes:
+      - ./load:/scripts
+      - ./evidence:/evidence
+
+volumes:
+  anvil-data:
+  pg-data:
+  pg-perf-data:
+  deploy-data:
+  foundry-home:

@@ -1,0 +1,117 @@
+Compiling 36 files with Solc 0.8.28
+Solc 0.8.28 finished in 1.61s
+Compiler run successful with warnings:
+Warning (5159): "selfdestruct" has been deprecated. Note that, starting from the Cancun hard fork, the underlying opcode no longer deletes the code and data associated with an account and only transfers its Ether to the beneficiary, unless executed in the same transaction in which the contract was created (see EIP-6780). Any use in newly deployed contracts is strongly discouraged even if the new behavior is taken into account. Future changes to the EVM might further reduce the functionality of the opcode.
+  --> test/AndxVault.t.sol:49:9:
+   |
+49 |         selfdestruct(target);
+   |         ^^^^^^^^^^^^
+
+
+Ran 24 tests for test/AndxVault.t.sol:AndxVaultTest
+[PASS] testFuzz_depositWithdraw_exactAccounting(uint96,uint96) (runs: 256, μ: 124830, ~: 124927)
+[FAIL: assertion failed: 0 != 1] test_callbackRecipient_cannotReenter() (gas: 742837)
+[FAIL: assertion failed: 0 != 1] test_callbackRecipient_reenterWithNextNonce_blocked() (gas: 763581)
+[PASS] test_chainIdChangeAfterSigning_rejects() (gas: 86162)
+[PASS] test_changedRecipient_amount_deadline_rejected() (gas: 211698)
+[FAIL: next call did not revert as expected] test_concurrentNonceReuse_onlyOneSucceeds() (gas: 154701)
+[FAIL: assertion failed: 0 != 1] test_deadlineEqualToBlockTime_ok_oneSecondLate_rejected() (gas: 136318)
+[PASS] test_deposit_creditsExactlyAndEmits() (gas: 72994)
+[PASS] test_deposit_zeroReverts() (gas: 16056)
+[PASS] test_digest_matchesIndependentEip712() (gas: 14367)
+[PASS] test_futureNonce_rejected() (gas: 80662)
+[PASS] test_highS_malleatedSignature_rejected() (gas: 135802)
+[PASS] test_malformedSignatures_rejected() (gas: 138497)
+[PASS] test_plainTransferReverts_forcedEthKeepsBackingAboveLiability() (gas: 113045)
+[PASS] test_precisionAbove2pow53() (gas: 123724)
+[FAIL: next call did not revert as expected] test_replay_rejected() (gas: 147216)
+[PASS] test_revertingRecipient_revertsWholeCall_stateUnchanged() (gas: 155869)
+[PASS] test_signatureForOtherDeployment_notAccepted() (gas: 788703)
+[FAIL: assertion failed: 0 != 1] test_twoOwnersIsolated() (gas: 180152)
+[FAIL: assertion failed: 0 != 1] test_withdraw_happyPath_bySomeoneElse() (gas: 134880)
+[PASS] test_wrongDomainName_wrongVersion_wrongChain_wrongContract_revert() (gas: 131272)
+[PASS] test_wrongSigner_reverts() (gas: 85470)
+[PASS] test_zeroAmount_and_overdraft_rejected() (gas: 113672)
+[PASS] test_zeroOwnerOrRecipient_rejected() (gas: 85576)
+Suite result: FAILED. 17 passed; 7 failed; 0 skipped; finished in 55.26ms (71.21ms CPU time)
+
+Ran 3 tests for test/AndxVault.invariant.t.sol:AndxVaultInvariantTest
+[FAIL: an invalid withdrawal succeeded: 1 != 0]
+	[Sequence] (original: 17, shrunk: 3)
+		sender=0x000000000000000000000000000000000000072D addr=[test/AndxVault.invariant.t.sol:VaultHandler]0x2e234DAe75C793f67A35089C9d99245E1C58470b calldata=deposit(uint256,uint256) args=[3, 533449 [5.334e5]]
+		sender=0x00000000000000000000000000000000000006e2 addr=[test/AndxVault.invariant.t.sol:VaultHandler]0x2e234DAe75C793f67A35089C9d99245E1C58470b calldata=withdrawValid(uint256,uint256,uint256,uint256) args=[10448006869273315932330551711970328207340470128382139602171265577870 [1.044e67], 115792089237316195423570985008687907853269984665640564039457584007913129639933 [1.157e77], 5917443690827882667345693983 [5.917e27], 394458039 [3.944e8]]
+		sender=0x000000000000000000000015858FdD46FE9Ed5eb addr=[test/AndxVault.invariant.t.sol:VaultHandler]0x2e234DAe75C793f67A35089C9d99245E1C58470b calldata=withdrawInvalid(uint256,uint256,uint256) args=[106089007518806408499249186807209762796992039072285301 [1.06e53], 251627259566033540342698311144652402336095380315507874695 [2.516e56], 46283404433 [4.628e10]]
+ invariant_atMostOncePerOwnerNonce() (runs: 0, calls: 0, reverts: 1)
+
+╭--------------+-----------------+-------+---------+----------╮
+| Contract     | Selector        | Calls | Reverts | Discards |
++=============================================================+
+| VaultHandler | deposit         | 7     | 0       | 0        |
+|--------------+-----------------+-------+---------+----------|
+| VaultHandler | forceEth        | 2     | 0       | 0        |
+|--------------+-----------------+-------+---------+----------|
+| VaultHandler | withdrawInvalid | 6     | 0       | 0        |
+|--------------+-----------------+-------+---------+----------|
+| VaultHandler | withdrawValid   | 3     | 1       | 0        |
+╰--------------+-----------------+-------+---------+----------╯
+
+[PASS] invariant_backingCoversLiability() (runs: 128, calls: 8192, reverts: 908)
+
+╭--------------+-----------------+-------+---------+----------╮
+| Contract     | Selector        | Calls | Reverts | Discards |
++=============================================================+
+| VaultHandler | deposit         | 1561  | 0       | 0        |
+|--------------+-----------------+-------+---------+----------|
+| VaultHandler | forceEth        | 1581  | 0       | 0        |
+|--------------+-----------------+-------+---------+----------|
+| VaultHandler | warp            | 1623  | 0       | 0        |
+|--------------+-----------------+-------+---------+----------|
+| VaultHandler | withdrawInvalid | 1739  | 0       | 0        |
+|--------------+-----------------+-------+---------+----------|
+| VaultHandler | withdrawValid   | 1688  | 908     | 0        |
+╰--------------+-----------------+-------+---------+----------╯
+
+[FAIL: nonce: 0 != 1]
+	[Sequence] (original: 5, shrunk: 2)
+		sender=0x00000000000000000000000000000000000005F0 addr=[test/AndxVault.invariant.t.sol:VaultHandler]0x2e234DAe75C793f67A35089C9d99245E1C58470b calldata=deposit(uint256,uint256) args=[890091805 [8.9e8], 1050]
+		sender=0x0000000000000000000000000000000000001A55 addr=[test/AndxVault.invariant.t.sol:VaultHandler]0x2e234DAe75C793f67A35089C9d99245E1C58470b calldata=withdrawValid(uint256,uint256,uint256,uint256) args=[104987209572998869738463691634327103923636140863070670477003 [1.049e59], 1401521356039477259882458481407434056627125898010669539641325970 [1.401e63], 373632605289597123049716861741092418928696888031696944045664812327161417 [3.736e71], 115792089237316195423570985008687907853269984665640564039457584007913129639934 [1.157e77]]
+ invariant_modelMatchesBalancesAndNonces() (runs: 0, calls: 0, reverts: 0)
+
+╭--------------+-----------------+-------+---------+----------╮
+| Contract     | Selector        | Calls | Reverts | Discards |
++=============================================================+
+| VaultHandler | deposit         | 3     | 0       | 0        |
+|--------------+-----------------+-------+---------+----------|
+| VaultHandler | withdrawInvalid | 1     | 0       | 0        |
+|--------------+-----------------+-------+---------+----------|
+| VaultHandler | withdrawValid   | 1     | 0       | 0        |
+╰--------------+-----------------+-------+---------+----------╯
+
+Suite result: FAILED. 1 passed; 2 failed; 0 skipped; finished in 893.21ms (917.22ms CPU time)
+
+Ran 2 test suites in 895.17ms (948.47ms CPU time): 18 tests passed, 9 failed, 0 skipped (27 total tests)
+
+Failing tests:
+Encountered 2 failing tests in test/AndxVault.invariant.t.sol:AndxVaultInvariantTest
+[FAIL: an invalid withdrawal succeeded: 1 != 0]
+	[Sequence] (original: 17, shrunk: 3)
+		sender=0x000000000000000000000000000000000000072D addr=[test/AndxVault.invariant.t.sol:VaultHandler]0x2e234DAe75C793f67A35089C9d99245E1C58470b calldata=deposit(uint256,uint256) args=[3, 533449 [5.334e5]]
+		sender=0x00000000000000000000000000000000000006e2 addr=[test/AndxVault.invariant.t.sol:VaultHandler]0x2e234DAe75C793f67A35089C9d99245E1C58470b calldata=withdrawValid(uint256,uint256,uint256,uint256) args=[10448006869273315932330551711970328207340470128382139602171265577870 [1.044e67], 115792089237316195423570985008687907853269984665640564039457584007913129639933 [1.157e77], 5917443690827882667345693983 [5.917e27], 394458039 [3.944e8]]
+		sender=0x000000000000000000000015858FdD46FE9Ed5eb addr=[test/AndxVault.invariant.t.sol:VaultHandler]0x2e234DAe75C793f67A35089C9d99245E1C58470b calldata=withdrawInvalid(uint256,uint256,uint256) args=[106089007518806408499249186807209762796992039072285301 [1.06e53], 251627259566033540342698311144652402336095380315507874695 [2.516e56], 46283404433 [4.628e10]]
+ invariant_atMostOncePerOwnerNonce() (runs: 0, calls: 0, reverts: 1)
+[FAIL: nonce: 0 != 1]
+	[Sequence] (original: 5, shrunk: 2)
+		sender=0x00000000000000000000000000000000000005F0 addr=[test/AndxVault.invariant.t.sol:VaultHandler]0x2e234DAe75C793f67A35089C9d99245E1C58470b calldata=deposit(uint256,uint256) args=[890091805 [8.9e8], 1050]
+		sender=0x0000000000000000000000000000000000001A55 addr=[test/AndxVault.invariant.t.sol:VaultHandler]0x2e234DAe75C793f67A35089C9d99245E1C58470b calldata=withdrawValid(uint256,uint256,uint256,uint256) args=[104987209572998869738463691634327103923636140863070670477003 [1.049e59], 1401521356039477259882458481407434056627125898010669539641325970 [1.401e63], 373632605289597123049716861741092418928696888031696944045664812327161417 [3.736e71], 115792089237316195423570985008687907853269984665640564039457584007913129639934 [1.157e77]]
+ invariant_modelMatchesBalancesAndNonces() (runs: 0, calls: 0, reverts: 0)
+
+Encountered 7 failing tests in test/AndxVault.t.sol:AndxVaultTest
+[FAIL: assertion failed: 0 != 1] test_callbackRecipient_cannotReenter() (gas: 742837)
+[FAIL: assertion failed: 0 != 1] test_callbackRecipient_reenterWithNextNonce_blocked() (gas: 763581)
+[FAIL: next call did not revert as expected] test_concurrentNonceReuse_onlyOneSucceeds() (gas: 154701)
+[FAIL: assertion failed: 0 != 1] test_deadlineEqualToBlockTime_ok_oneSecondLate_rejected() (gas: 136318)
+[FAIL: next call did not revert as expected] test_replay_rejected() (gas: 147216)
+[FAIL: assertion failed: 0 != 1] test_twoOwnersIsolated() (gas: 180152)
+[FAIL: assertion failed: 0 != 1] test_withdraw_happyPath_bySomeoneElse() (gas: 134880)
+
+Encountered a total of 9 failing tests, 18 tests succeeded
