@@ -30,6 +30,30 @@ export const withdrawTypes = {
   ],
 } as const;
 
+/** The domain fields of OpenZeppelin EIP712, as used by the vault. */
+const EIP712_DOMAIN_TYPE = [
+  { name: 'name', type: 'string' },
+  { name: 'version', type: 'string' },
+  { name: 'chainId', type: 'uint256' },
+  { name: 'verifyingContract', type: 'address' },
+] as const;
+
+export const withdrawDomain = (chainId: number, vault: Address) => ({ name: 'AndX Vault', version: '1', chainId: BigInt(chainId), verifyingContract: vault }) as const;
+
+/**
+ * JSON for eth_signTypedData_v4. The types must include EIP712Domain: without it viem serializes an
+ * empty domain, the wallet signs a digest the vault rejects, and the user is not shown chain/contract.
+ */
+export function withdrawTypedDataJson(chainId: number, vault: Address, auth: WithdrawAuth): string {
+  const domain = withdrawDomain(chainId, vault);
+  return serializeTypedData({
+    domain,
+    types: { EIP712Domain: EIP712_DOMAIN_TYPE, ...withdrawTypes },
+    primaryType: 'Withdraw',
+    message: auth,
+  });
+}
+
 export class Wallet {
   constructor(readonly p: Eip1193Provider) {}
 
@@ -50,6 +74,10 @@ export class Wallet {
     const b = (await this.p.request({ method: 'eth_getBlockByNumber', params: ['latest', false] })) as { timestamp: Hex };
     return BigInt(b.timestamp);
   }
+  /** Native ETH held by the address itself (not vault credit). */
+  async walletBalance(who: Address): Promise<bigint> {
+    return BigInt((await this.p.request({ method: 'eth_getBalance', params: [who, 'latest'] })) as Hex);
+  }
   async gasPrice(): Promise<bigint> {
     return BigInt((await this.p.request({ method: 'eth_gasPrice' })) as Hex);
   }
@@ -67,13 +95,7 @@ export class Wallet {
 
   /** eth_signTypedData_v4: the wallet shows owner/recipient/amount/nonce/deadline and the domain (chain + vault). */
   async signWithdraw(chainId: number, vault: `0x${string}`, auth: WithdrawAuth): Promise<Hex> {
-    const json = serializeTypedData({
-      domain: { name: 'AndX Vault', version: '1', chainId, verifyingContract: vault },
-      types: withdrawTypes,
-      primaryType: 'Withdraw',
-      message: auth,
-    });
-    return (await this.p.request({ method: 'eth_signTypedData_v4', params: [auth.owner, json] })) as Hex;
+    return (await this.p.request({ method: 'eth_signTypedData_v4', params: [auth.owner, withdrawTypedDataJson(chainId, vault, auth)] })) as Hex;
   }
 
   async estimateWithdrawGas(from: `0x${string}`, vault: `0x${string}`, auth: WithdrawAuth, sig: Hex): Promise<bigint> {
@@ -121,7 +143,11 @@ export class Wallet {
 
 /** Human-readable reason for a contract revert surfaced by a wallet/RPC error (best effort). */
 export function revertReason(e: unknown): string {
-  const data = (e as { data?: unknown })?.data ?? (e as { error?: { data?: unknown } })?.error?.data;
+  const message = (e as Error)?.message ?? '';
+  // Some providers only put the revert data in the message text: "custom error 0x<selector>: <args>".
+  const inMessage = /custom error (0x[0-9a-fA-F]{8}):?\s*([0-9a-fA-F]*)/.exec(message);
+  const data =
+    (e as { data?: unknown })?.data ?? (e as { error?: { data?: unknown } })?.error?.data ?? (inMessage ? inMessage[1]! + inMessage[2]! : undefined);
   if (typeof data === 'string' && data.startsWith('0x') && data.length >= 10) {
     try {
       const d = decodeErrorResult({ abi: vaultAbi, data: data as Hex });
@@ -130,5 +156,5 @@ export function revertReason(e: unknown): string {
       /* fallthrough */
     }
   }
-  return (e as Error)?.message?.split('\n')[0] ?? 'unknown error';
+  return message.split('\n')[0] || 'unknown error';
 }

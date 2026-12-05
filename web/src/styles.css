@@ -14,3 +14,5 @@ button { padding: .4rem .9rem; font: inherit; cursor: pointer; }
 .review dl { display: grid; grid-template-columns: max-content 1fr; gap: .25rem 1rem; }
 .review dt { color: #666; } code { font-size: .85em; word-break: break-all; }
 table { width: 100%; border-collapse: collapse; font-size: .9rem; } td, th { text-align: left; padding: .25rem; border-bottom: 1px solid #eee; }
+.balances { display: grid; grid-template-columns: max-content 1fr; gap: .25rem 1rem; align-items: baseline; margin: .2rem 0 .5rem; }
+.balances dt { color: #666; } .balances dd { margin: 0; }

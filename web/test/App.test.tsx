@@ -18,6 +18,7 @@ class MockWallet implements Eip1193Provider {
   chainId = 31337;
   accounts = [ALICE];
   vaultBalance = parseEther('2');
+  walletEth = parseEther('10000');
   nonce = 0n;
   signBehavior: 'ok' | 'reject' = 'ok';
   sendBehavior: 'ok' | 'reject' = 'ok';
@@ -59,6 +60,8 @@ class MockWallet implements Eip1193Provider {
       }
       case 'eth_getBlockByNumber':
         return { timestamp: '0x6553f100', number: '0x10' };
+      case 'eth_getBalance':
+        return '0x' + this.walletEth.toString(16);
       case 'eth_gasPrice':
         return '0x3b9aca00'; // 1 gwei
       case 'eth_estimateGas':
@@ -119,6 +122,7 @@ describe('web flow', () => {
     expect(await screen.findByTestId('account')).toHaveProperty('textContent', ALICE);
     expect(screen.getByTestId('chain').textContent).toBe('31337');
     expect((await screen.findByTestId('balance')).textContent).toBe('2 ETH');
+    expect((await screen.findByTestId('wallet-balance')).textContent).toBe('10000 ETH');
     await toReview();
     const review = await screen.findByTestId('review');
     expect(review.textContent).toContain(CAROL);

@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import type { Hex } from 'viem';
 import { isAbortError } from '../lib/abort';
+import { withdrawDeadline } from '../lib/deadline';
 import { errorMessage, formatEth } from '../lib/format';
 import { IDLE_TX, type TxState } from '../lib/tx';
 import { validateWithdrawDraft, type WithdrawDraft } from '../lib/validation';
@@ -53,7 +54,7 @@ export function useWithdraw() {
       if (amount > balance) return patch({ message: `Insufficient vault balance: you have ${formatEth(balance)}.` });
       setState({
         step: 'review',
-        auth: { owner, recipient, amount, nonce, deadline: now + BigInt(deadlineMinutes * 60) },
+        auth: { owner, recipient, amount, nonce, deadline: withdrawDeadline(now, Date.now(), deadlineMinutes) },
         gasPrice,
         tx: IDLE_TX,
       });

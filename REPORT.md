@@ -39,7 +39,7 @@ Numbers are **MEASURED** (output in `evidence/`), **ESTIMATED** or **NOT RUN**. 
 2. **Phishing signature** — wallet shows typed fields, app review step, short deadlines; residual: blind approval.
 3. **API abuse** — per-replica limiter; mitigate with a shared limiter and CDN cache; residual: distributed sources.
 
-## 6. Test matrix (`make test`: 27 forge + 70 backend + 30 web pass)
+## 6. Test matrix (`make test`: 27 forge + 70 backend + 36 web pass)
 | Case | Command | Result | Evidence |
 |---|---|---|---|
 | all §06 contract cases (signer/domain, fields, high-s, replay, deadline, overdraft, callback, reverting recipient, 2^53+1) | `make test-contracts` | pass | `evidence/tests/forge-test.txt` |

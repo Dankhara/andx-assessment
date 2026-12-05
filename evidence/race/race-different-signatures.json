@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T19:54:31.981Z",
+  "generatedAt": "2026-12-05T06:07:55.343Z",
   "scenario": "20 different signed withdrawals (nonces 0..9 x 2 recipients, 0.3 ETH each) against a 1 ETH balance, one block",
   "successes": 3,
   "paidWei": "900000000000000000",

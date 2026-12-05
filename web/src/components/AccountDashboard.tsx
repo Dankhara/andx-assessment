@@ -31,7 +31,7 @@ export function AccountDashboard({ api, wallet, owner, chainId, vault, pollMs, r
   );
   return (
     <SessionContext.Provider value={session}>
-      <BalanceCard account={data.account} onchainBalance={data.onchainBalance} />
+      <BalanceCard account={data.account} onchainBalance={data.onchainBalance} walletBalance={data.walletBalance} />
       <DepositSection />
       <WithdrawSection />
       <HistorySection items={data.history} hasMore={data.hasMore} onLoadMore={() => void data.loadMore()} />

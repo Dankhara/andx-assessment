@@ -19,6 +19,7 @@ interface Params {
 export function useAccountData({ api, wallet, owner, vault, pollMs, notify }: Params) {
   const [account, setAccount] = useState<Account | null>(null);
   const [onchainBalance, setOnchainBalance] = useState<bigint | null>(null);
+  const [walletBalance, setWalletBalance] = useState<bigint | null>(null);
   const [history, setHistory] = useState<HistoryItem[]>([]);
   const [cursor, setCursor] = useState<string | null>(null);
   const signal = useUnmountSignal();
@@ -26,16 +27,18 @@ export function useAccountData({ api, wallet, owner, vault, pollMs, notify }: Pa
   const refresh = useCallback(async () => {
     const s = signal();
     try {
-      const [a, page, onchain] = await Promise.all([
+      const [a, page, onchain, ownWallet] = await Promise.all([
         api.account(owner),
         api.history(owner, null, PAGE_SIZE),
         wallet.onchainBalance(vault, owner).catch(() => null),
+        wallet.walletBalance(owner).catch(() => null),
       ]);
       if (s.aborted) return;
       setAccount(a);
       setHistory(page.items);
       setCursor(page.nextCursor);
       setOnchainBalance(onchain);
+      setWalletBalance(ownWallet);
     } catch (e) {
       if (!s.aborted) notify(`Could not load account: ${e instanceof ApiError ? e.code : errorMessage(e)}`);
     }
@@ -66,5 +69,5 @@ export function useAccountData({ api, wallet, owner, vault, pollMs, notify }: Pa
     }
   }, [api, owner, cursor, notify, refresh, signal]);
 
-  return { account, onchainBalance, history, hasMore: cursor !== null, refresh, loadMore };
+  return { account, onchainBalance, walletBalance, history, hasMore: cursor !== null, refresh, loadMore };
 }

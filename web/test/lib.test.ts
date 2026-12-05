@@ -1,4 +1,6 @@
 import { describe, it, expect } from 'vitest';
+import { withdrawDeadline } from '../src/lib/deadline';
+import { revertReason } from '../src/services/wallet';
 import { parseEther } from 'viem';
 import { confirmations, isBusy, isFinished } from '../src/lib/tx';
 import { parseEthAmount, validateWithdrawDraft } from '../src/lib/validation';
@@ -47,5 +49,27 @@ describe('tx state helpers', () => {
     expect(isBusy({ phase: 'done' })).toBe(false);
     expect(isFinished({ phase: 'failed' })).toBe(true);
     expect(isFinished({ phase: 'reconciling' })).toBe(false);
+  });
+});
+
+describe('withdrawDeadline', () => {
+  it('uses the local clock when the latest block is old (idle anvil)', () => {
+    const staleBlock = 1_000n;
+    expect(withdrawDeadline(staleBlock, 5_000_000, 10)).toBe(5_000n + 600n);
+  });
+  it('uses the block time when the chain is ahead of the local clock', () => {
+    expect(withdrawDeadline(9_000n, 5_000_000, 1)).toBe(9_060n);
+  });
+});
+
+describe('revertReason', () => {
+  it('decodes a custom error that only appears in the message text', () => {
+    const e = new Error(
+      'execution reverted: custom error 0xaa2fd925: 000000000000000000000000000000000000000000000000000000006b1392df000000000000000000000000000000000000000000000000000000006b1399f8',
+    );
+    expect(revertReason(e)).toBe('Expired(1796444895, 1796446712)');
+  });
+  it('falls back to the first message line', () => {
+    expect(revertReason(new Error('boom\nstack'))).toBe('boom');
   });
 });

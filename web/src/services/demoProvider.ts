@@ -7,6 +7,29 @@ import { mnemonicToAccount } from 'viem/accounts';
 import { foundry } from 'viem/chains';
 import type { Eip1193Provider } from './eip1193';
 
+type Field = { name: string; type: string };
+type TypedDataJson = { domain: Record<string, unknown>; types: Record<string, Field[]>; primaryType: string; message: Record<string, unknown> };
+
+/**
+ * eth_signTypedData_v4 carries JSON, where uint256 values arrive as decimal strings. Restore them
+ * to bigint from the declared field types so the signed struct is exactly the one the app built.
+ */
+function parseTypedDataJson(json: string): TypedDataDefinition {
+  const td = JSON.parse(json) as TypedDataJson;
+  const { EIP712Domain: domainTypes, ...types } = td.types;
+  const revive = (fields: Field[] | undefined, value: Record<string, unknown>) =>
+    Object.fromEntries(Object.entries(value).map(([k, v]) => {
+      const type = fields?.find((f) => f.name === k)?.type ?? '';
+      return [k, /^u?int\d*$/.test(type) && typeof v === 'string' ? BigInt(v) : v];
+    }));
+  return {
+    domain: revive(domainTypes, td.domain),
+    types,
+    primaryType: td.primaryType,
+    message: revive(types[td.primaryType], td.message),
+  } as unknown as TypedDataDefinition;
+}
+
 export const DEMO_MNEMONIC = 'test test test test test test test test test test test junk'; // Anvil default, public
 
 export function createDemoProvider(rpcUrl: string, initialIndex = 1): Eip1193Provider & { setAccountIndex(i: number): void; index: number } {
@@ -36,9 +59,7 @@ export function createDemoProvider(rpcUrl: string, initialIndex = 1): Eip1193Pro
           return [account.address];
         case 'eth_signTypedData_v4': {
           const [, json] = params as [string, string];
-          const td = JSON.parse(json) as TypedDataDefinition & { types: Record<string, unknown> };
-          const { EIP712Domain: _d, ...types } = td.types;
-          return account.signTypedData({ ...td, types } as TypedDataDefinition);
+          return account.signTypedData(parseTypedDataJson(json));
         }
         case 'eth_sendTransaction': {
           const [tx] = params as [{ to: `0x${string}`; data?: `0x${string}`; value?: `0x${string}`; gas?: `0x${string}` }];

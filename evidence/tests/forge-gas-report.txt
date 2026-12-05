@@ -25,7 +25,7 @@ Ran 24 tests for test/AndxVault.t.sol:AndxVaultTest
 [PASS] test_wrongSigner_reverts() (gas: 131410)
 [PASS] test_zeroAmount_and_overdraft_rejected() (gas: 253100)
 [PASS] test_zeroOwnerOrRecipient_rejected() (gas: 151932)
-Suite result: ok. 24 passed; 0 failed; 0 skipped; finished in 89.80ms (106.03ms CPU time)
+Suite result: ok. 24 passed; 0 failed; 0 skipped; finished in 72.27ms (82.81ms CPU time)
 
 ╭--------------------------------------+-----------------+-------+--------+--------+---------╮
 | src/AndxVault.sol:AndxVault Contract |                 |       |        |        |         |
@@ -74,4 +74,4 @@ Suite result: ok. 24 passed; 0 failed; 0 skipped; finished in 89.80ms (106.03ms 
 ╰--------------------------------------------------+-----------------+--------+--------+--------+---------╯
 
 
-Ran 1 test suite in 125.06ms (89.80ms CPU time): 24 tests passed, 0 failed, 0 skipped (24 total tests)
+Ran 1 test suite in 93.13ms (72.27ms CPU time): 24 tests passed, 0 failed, 0 skipped (24 total tests)

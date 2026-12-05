@@ -1,7 +1,7 @@
 # AndX Vault
 
 Native-ETH vault with EIP-712 signed withdrawals (Solidity/Foundry), a TypeScript indexer and read API (Fastify + PostgreSQL), and a React web app. Everything runs in Docker.
-Design, evidence and limitations: `REPORT.md`. AI assistance: `AI_USAGE.md`.
+How it fits together: `ARCHITECTURE.md`. Design, evidence and limitations: `REPORT.md`. AI assistance: `AI_USAGE.md`.
 
 ## Prerequisites
 - Docker with Compose v2 (Docker Desktop running)
@@ -23,7 +23,7 @@ Check the API: `curl -s 127.0.0.1:8080/health` → `"ready":true`; the indexer r
 ```bash
 make test    # contracts + backend + web + mutation check; nonzero on any failure
 ```
-Expected: 27 forge + 70 backend + 30 web tests pass, `MUTANT KILLED`, `ALL TESTS PASSED`. Outputs go to `evidence/tests/`.
+Expected: 27 forge + 70 backend + 36 web tests pass, `MUTANT KILLED`, `ALL TESTS PASSED`. Outputs go to `evidence/tests/`.
 
 ## All commands
 | Command | What it does |

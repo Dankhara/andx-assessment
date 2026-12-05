@@ -1,5 +1,5 @@
 --- /work/src/AndxVault.sol	2026-12-04 17:51:22.771045855 +0000
-+++ src/AndxVault.sol	2026-12-04 19:47:13.628745006 +0000
++++ src/AndxVault.sol	2026-12-05 06:08:03.066982003 +0000
 @@ -58,7 +58,7 @@
              balances[auth.owner] = bal - auth.amount; // checked above
          }
