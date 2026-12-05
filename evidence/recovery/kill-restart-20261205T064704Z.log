@@ -1,0 +1,72 @@
+start 2026-12-05T06:47:04Z
+ Container andx-anvil-1  Running
+--- kill #1 at 06:47:05: checkpoint before kill:
+482 482
+andx-indexer-1
+ Container andx-anvil-1  Waiting
+ Container andx-db-1  Waiting
+ Container andx-anvil-1  Healthy
+ Container andx-db-1  Healthy
+ Container andx-indexer-1  Starting
+ Container andx-indexer-1  Started
+--- kill #2 at 06:47:09: checkpoint before kill:
+510 510
+andx-indexer-1
+ Container andx-db-1  Waiting
+ Container andx-anvil-1  Waiting
+ Container andx-anvil-1  Healthy
+ Container andx-db-1  Healthy
+ Container andx-indexer-1  Starting
+ Container andx-indexer-1  Started
+--- kill #3 at 06:47:12: checkpoint before kill:
+513 513
+andx-indexer-1
+ Container andx-anvil-1  Waiting
+ Container andx-db-1  Waiting
+ Container andx-db-1  Healthy
+ Container andx-anvil-1  Healthy
+ Container andx-indexer-1  Starting
+ Container andx-indexer-1  Started
+--- kill #4 at 06:47:16: checkpoint before kill:
+553 553
+andx-indexer-1
+ Container andx-anvil-1  Waiting
+ Container andx-db-1  Waiting
+ Container andx-db-1  Healthy
+ Container andx-anvil-1  Healthy
+ Container andx-indexer-1  Starting
+ Container andx-indexer-1  Started
+{"sent":150,"head":618}
+--- kill #5 at 06:47:20: checkpoint before kill:
+633 633
+andx-indexer-1
+ Container andx-db-1  Waiting
+ Container andx-anvil-1  Waiting
+ Container andx-anvil-1  Healthy
+ Container andx-db-1  Healthy
+ Container andx-indexer-1  Starting
+ Container andx-indexer-1  Started
+--- kill #6 at 06:47:23: checkpoint before kill:
+634 634
+andx-indexer-1
+ Container andx-db-1  Waiting
+ Container andx-anvil-1  Waiting
+ Container andx-anvil-1  Healthy
+ Container andx-db-1  Healthy
+ Container andx-indexer-1  Starting
+ Container andx-indexer-1  Started
+--- traffic finished; indexer restart log lines:
+{"t":"2026-12-05T06:47:16.439Z","level":"info","msg":"committed","from":518,"to":551,"events":34,"inserted":34,"head":551,"lag":0}
+{"t":"2026-12-05T06:47:16.450Z","level":"info","msg":"committed","from":552,"to":553,"events":2,"inserted":2,"head":553,"lag":0}
+{"t":"2026-12-05T06:47:18.743Z","level":"info","msg":"writer lease acquired","chainId":31337,"contract":"0x5fbdb2315678afecb367f032d93f642f64180aa3"}
+{"t":"2026-12-05T06:47:18.781Z","level":"info","msg":"indexer started","chainId":31337,"contract":"0x5fbdb2315678afecb367f032d93f642f64180aa3","rpc":"http://anvil:8545","deployBlock":1}
+{"t":"2026-12-05T06:47:18.883Z","level":"info","msg":"committed","from":554,"to":603,"events":50,"inserted":50,"head":626,"lag":23}
+{"t":"2026-12-05T06:47:18.922Z","level":"info","msg":"committed","from":604,"to":629,"events":26,"inserted":26,"head":629,"lag":0}
+{"t":"2026-12-05T06:47:18.932Z","level":"info","msg":"committed","from":630,"to":631,"events":2,"inserted":2,"head":631,"lag":0}
+{"t":"2026-12-05T06:47:18.938Z","level":"info","msg":"committed","from":632,"to":632,"events":1,"inserted":1,"head":632,"lag":0}
+{"t":"2026-12-05T06:47:19.972Z","level":"info","msg":"committed","from":633,"to":633,"events":1,"inserted":1,"head":633,"lag":0}
+{"t":"2026-12-05T06:47:22.289Z","level":"info","msg":"writer lease acquired","chainId":31337,"contract":"0x5fbdb2315678afecb367f032d93f642f64180aa3"}
+{"t":"2026-12-05T06:47:22.331Z","level":"info","msg":"indexer started","chainId":31337,"contract":"0x5fbdb2315678afecb367f032d93f642f64180aa3","rpc":"http://anvil:8545","deployBlock":1}
+{"t":"2026-12-05T06:47:22.358Z","level":"info","msg":"committed","from":634,"to":634,"events":1,"inserted":1,"head":634,"lag":0}
+--- reconcile
+done 2026-12-05T06:47:27Z

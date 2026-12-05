@@ -25,7 +25,7 @@ Ran 24 tests for test/AndxVault.t.sol:AndxVaultTest
 [PASS] test_wrongSigner_reverts() (gas: 85470)
 [PASS] test_zeroAmount_and_overdraft_rejected() (gas: 129938)
 [PASS] test_zeroOwnerOrRecipient_rejected() (gas: 85576)
-Suite result: ok. 24 passed; 0 failed; 0 skipped; finished in 74.25ms (83.69ms CPU time)
+Suite result: ok. 24 passed; 0 failed; 0 skipped; finished in 63.54ms (72.96ms CPU time)
 
 Ran 3 tests for test/AndxVault.invariant.t.sol:AndxVaultInvariantTest
 [PASS] invariant_atMostOncePerOwnerNonce() (runs: 128, calls: 8192, reverts: 0)
@@ -97,6 +97,6 @@ Logs:
   invalid attempts      13
   time warps            11
 
-Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 1.84s (4.42s CPU time)
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 2.02s (5.05s CPU time)
 
-Ran 2 test suites in 1.85s (1.92s CPU time): 27 tests passed, 0 failed, 0 skipped (27 total tests)
+Ran 2 test suites in 2.02s (2.08s CPU time): 27 tests passed, 0 failed, 0 skipped (27 total tests)

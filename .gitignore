@@ -40,3 +40,6 @@ npm-debug.log*
 
 # --- private correspondence ---
 /whatsapp.txt
+
+# Local notes, not part of the submission
+PERFORMANCE.md

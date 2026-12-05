@@ -1,4 +1,6 @@
 MUTANT KILLED: 18 failing tests with the nonce increment removed (source restored: never modified)
+[FAIL: an invalid withdrawal succeeded: 1 != 0]
+[FAIL: nonce: 0 != 1]
 [FAIL: assertion failed: 0 != 1] test_callbackRecipient_cannotReenter() (gas: 742837)
 [FAIL: assertion failed: 0 != 1] test_callbackRecipient_reenterWithNextNonce_blocked() (gas: 763581)
 [FAIL: next call did not revert as expected] test_concurrentNonceReuse_onlyOneSucceeds() (gas: 154701)
@@ -6,8 +8,6 @@ MUTANT KILLED: 18 failing tests with the nonce increment removed (source restore
 [FAIL: next call did not revert as expected] test_replay_rejected() (gas: 147216)
 [FAIL: assertion failed: 0 != 1] test_twoOwnersIsolated() (gas: 180152)
 [FAIL: assertion failed: 0 != 1] test_withdraw_happyPath_bySomeoneElse() (gas: 134880)
-[FAIL: an invalid withdrawal succeeded: 1 != 0]
-[FAIL: nonce: 0 != 1]
 [FAIL: an invalid withdrawal succeeded: 1 != 0]
 [FAIL: nonce: 0 != 1]
 [FAIL: assertion failed: 0 != 1] test_callbackRecipient_cannotReenter() (gas: 742837)
