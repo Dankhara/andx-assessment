@@ -1,9 +1,9 @@
 {
-  "candidate": "",
+  "candidate": "Divyesh",
   "role": "Full-Stack Blockchain Developer",
-  "commit": "",
-  "startedAtISO8601": "",
-  "submittedAtISO8601": "",
+  "commit": "1f1d54b3cfab437dea497a3e55253973e9393fa7",
+  "startedAtISO8601": "2026-12-04T23:00:00+05:30",
+  "submittedAtISO8601": "2026-12-05T13:05:44+05:30",
   "platform": "Docker Compose: anvil (Foundry v1.4.0), PostgreSQL 17.6, Node 22.20 API+indexer (Fastify 5, viem 2), React 19 web via nginx",
   "setupCommand": "make up && make seed",
   "testCommand": "make test",
@@ -39,5 +39,5 @@
   "loadMeasuredRPS": 1997.3,
   "deviceOrMachine": "Apple M1, 8 GB RAM, Docker Desktop 28.1.1 VM (8 vCPU, 5.8 GiB)",
   "aiUsageFile": "AI_USAGE.md",
-  "recordingPathOrURL": ""
+  "recordingPathOrURL": "https://merqet.com/screen-recording-2026-12-05.mp4"
 }
